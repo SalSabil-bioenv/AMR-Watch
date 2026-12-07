@@ -1,0 +1,1141 @@
+
+
+IMPORTANT WARNING: Sequences SRR33816282 and SRR33816859 are exactly identical
+
+
+IMPORTANT WARNING: Sequences SRR35795653 and SRR35795654 are exactly identical
+
+
+IMPORTANT WARNING: Sequences SRR35795653 and SRR35795936 are exactly identical
+
+IMPORTANT WARNING
+Found 3 sequences that are exactly identical to other sequences in the alignment.
+Normally they should be excluded from the analysis.
+
+Just in case you might need it, an alignment file with 
+sequence duplicates removed is printed to file rpoB_aligned.fasta.reduced
+
+
+Using BFGS method to optimize GTR rate parameters, to disable this specify "--no-bfgs" 
+
+
+
+This is RAxML version 8.2.12 released by Alexandros Stamatakis on May 2018.
+
+With greatly appreciated code contributions by:
+Andre Aberer      (HITS)
+Simon Berger      (HITS)
+Alexey Kozlov     (HITS)
+Kassian Kobert    (HITS)
+David Dao         (KIT and HITS)
+Sarah Lutteropp   (KIT and HITS)
+Nick Pattengale   (Sandia)
+Wayne Pfeiffer    (SDSC)
+Akifumi S. Tanabe (NRIFS)
+Charlie Taylor    (UF)
+
+
+Alignment has 23 distinct alignment patterns
+
+Proportion of gaps and completely undetermined characters in this alignment: 0.00%
+
+RAxML rapid bootstrapping and subsequent ML search
+
+Using 1 distinct models/data partitions with joint branch length optimization
+
+
+
+Executing 1000 rapid bootstrap inferences and thereafter a thorough ML search 
+
+All free model parameters will be estimated by RAxML
+GAMMA model of rate heterogeneity, ML estimate of alpha-parameter
+
+GAMMA Model parameters will be estimated up to an accuracy of 0.1000000000 Log Likelihood units
+
+Partition: 0
+Alignment Patterns: 23
+Name: No Name Provided
+DataType: DNA
+Substitution Matrix: GTR
+
+
+
+
+RAxML was called as follows:
+
+raxmlHPC-PTHREADS -f a -m GTRGAMMA -p 12345 -x 12345 -N 1000 -s rpoB_aligned.fasta -n AMR_WATCH -T 4 
+
+
+
+Time for BS model parameter optimization 0.008928
+Bootstrap[0]: Time 0.019886 seconds, bootstrap likelihood -5762.389517, best rearrangement setting 13
+Bootstrap[1]: Time 0.009346 seconds, bootstrap likelihood -5827.747733, best rearrangement setting 13
+Bootstrap[2]: Time 0.006880 seconds, bootstrap likelihood -5808.894084, best rearrangement setting 12
+Bootstrap[3]: Time 0.007301 seconds, bootstrap likelihood -5755.127948, best rearrangement setting 15
+Bootstrap[4]: Time 0.007138 seconds, bootstrap likelihood -5764.737478, best rearrangement setting 10
+Bootstrap[5]: Time 0.007199 seconds, bootstrap likelihood -5777.742666, best rearrangement setting 10
+Bootstrap[6]: Time 0.010085 seconds, bootstrap likelihood -5729.603429, best rearrangement setting 6
+Bootstrap[7]: Time 0.007700 seconds, bootstrap likelihood -5792.562081, best rearrangement setting 14
+Bootstrap[8]: Time 0.011585 seconds, bootstrap likelihood -5740.064468, best rearrangement setting 5
+Bootstrap[9]: Time 0.011764 seconds, bootstrap likelihood -5800.218041, best rearrangement setting 7
+Bootstrap[10]: Time 0.011270 seconds, bootstrap likelihood -5760.698961, best rearrangement setting 7
+Bootstrap[11]: Time 0.009853 seconds, bootstrap likelihood -5791.791023, best rearrangement setting 5
+Bootstrap[12]: Time 0.008032 seconds, bootstrap likelihood -5820.716294, best rearrangement setting 8
+Bootstrap[13]: Time 0.010046 seconds, bootstrap likelihood -5754.115115, best rearrangement setting 7
+Bootstrap[14]: Time 0.007000 seconds, bootstrap likelihood -5755.211154, best rearrangement setting 12
+Bootstrap[15]: Time 0.007000 seconds, bootstrap likelihood -5809.308731, best rearrangement setting 15
+Bootstrap[16]: Time 0.007542 seconds, bootstrap likelihood -5759.850510, best rearrangement setting 12
+Bootstrap[17]: Time 0.010908 seconds, bootstrap likelihood -5714.773747, best rearrangement setting 12
+Bootstrap[18]: Time 0.007013 seconds, bootstrap likelihood -5833.434476, best rearrangement setting 5
+Bootstrap[19]: Time 0.007670 seconds, bootstrap likelihood -5739.487629, best rearrangement setting 8
+Bootstrap[20]: Time 0.012013 seconds, bootstrap likelihood -5807.459551, best rearrangement setting 10
+Bootstrap[21]: Time 0.007531 seconds, bootstrap likelihood -5691.935018, best rearrangement setting 6
+Bootstrap[22]: Time 0.007106 seconds, bootstrap likelihood -5737.635389, best rearrangement setting 5
+Bootstrap[23]: Time 0.007868 seconds, bootstrap likelihood -5773.320188, best rearrangement setting 7
+Bootstrap[24]: Time 0.007641 seconds, bootstrap likelihood -5752.614105, best rearrangement setting 8
+Bootstrap[25]: Time 0.012457 seconds, bootstrap likelihood -5756.552223, best rearrangement setting 6
+Bootstrap[26]: Time 0.007704 seconds, bootstrap likelihood -5808.100238, best rearrangement setting 12
+Bootstrap[27]: Time 0.013138 seconds, bootstrap likelihood -5797.360861, best rearrangement setting 10
+Bootstrap[28]: Time 0.007352 seconds, bootstrap likelihood -5778.564236, best rearrangement setting 11
+Bootstrap[29]: Time 0.012106 seconds, bootstrap likelihood -5839.263293, best rearrangement setting 12
+Bootstrap[30]: Time 0.015012 seconds, bootstrap likelihood -5777.446396, best rearrangement setting 15
+Bootstrap[31]: Time 0.008099 seconds, bootstrap likelihood -5745.803127, best rearrangement setting 15
+Bootstrap[32]: Time 0.007901 seconds, bootstrap likelihood -5780.753685, best rearrangement setting 6
+Bootstrap[33]: Time 0.013751 seconds, bootstrap likelihood -5757.072792, best rearrangement setting 15
+Bootstrap[34]: Time 0.008742 seconds, bootstrap likelihood -5729.895512, best rearrangement setting 11
+Bootstrap[35]: Time 0.009777 seconds, bootstrap likelihood -5809.278369, best rearrangement setting 8
+Bootstrap[36]: Time 0.013641 seconds, bootstrap likelihood -5766.192196, best rearrangement setting 9
+Bootstrap[37]: Time 0.014476 seconds, bootstrap likelihood -5811.146074, best rearrangement setting 11
+Bootstrap[38]: Time 0.011180 seconds, bootstrap likelihood -5750.066797, best rearrangement setting 8
+Bootstrap[39]: Time 0.007844 seconds, bootstrap likelihood -5748.055859, best rearrangement setting 13
+Bootstrap[40]: Time 0.015084 seconds, bootstrap likelihood -5773.121056, best rearrangement setting 13
+Bootstrap[41]: Time 0.008319 seconds, bootstrap likelihood -5809.560035, best rearrangement setting 10
+Bootstrap[42]: Time 0.008177 seconds, bootstrap likelihood -5750.719754, best rearrangement setting 5
+Bootstrap[43]: Time 0.008247 seconds, bootstrap likelihood -5824.544986, best rearrangement setting 14
+Bootstrap[44]: Time 0.008201 seconds, bootstrap likelihood -5723.438308, best rearrangement setting 10
+Bootstrap[45]: Time 0.011014 seconds, bootstrap likelihood -5787.022378, best rearrangement setting 15
+Bootstrap[46]: Time 0.008647 seconds, bootstrap likelihood -5796.704155, best rearrangement setting 14
+Bootstrap[47]: Time 0.009269 seconds, bootstrap likelihood -5764.210118, best rearrangement setting 8
+Bootstrap[48]: Time 0.013260 seconds, bootstrap likelihood -5787.638997, best rearrangement setting 6
+Bootstrap[49]: Time 0.007830 seconds, bootstrap likelihood -5781.079359, best rearrangement setting 7
+Bootstrap[50]: Time 0.009934 seconds, bootstrap likelihood -5733.193555, best rearrangement setting 7
+Bootstrap[51]: Time 0.014891 seconds, bootstrap likelihood -5768.819130, best rearrangement setting 11
+Bootstrap[52]: Time 0.012086 seconds, bootstrap likelihood -5730.264988, best rearrangement setting 12
+Bootstrap[53]: Time 0.007525 seconds, bootstrap likelihood -5775.281037, best rearrangement setting 8
+Bootstrap[54]: Time 0.011123 seconds, bootstrap likelihood -5769.680556, best rearrangement setting 9
+Bootstrap[55]: Time 0.007807 seconds, bootstrap likelihood -5796.486397, best rearrangement setting 11
+Bootstrap[56]: Time 0.008421 seconds, bootstrap likelihood -5806.456002, best rearrangement setting 5
+Bootstrap[57]: Time 0.013553 seconds, bootstrap likelihood -5740.572587, best rearrangement setting 7
+Bootstrap[58]: Time 0.009235 seconds, bootstrap likelihood -5717.254278, best rearrangement setting 10
+Bootstrap[59]: Time 0.008189 seconds, bootstrap likelihood -5910.972680, best rearrangement setting 9
+Bootstrap[60]: Time 0.008457 seconds, bootstrap likelihood -5777.219217, best rearrangement setting 7
+Bootstrap[61]: Time 0.013513 seconds, bootstrap likelihood -5695.223545, best rearrangement setting 5
+Bootstrap[62]: Time 0.012686 seconds, bootstrap likelihood -5788.928031, best rearrangement setting 11
+Bootstrap[63]: Time 0.011262 seconds, bootstrap likelihood -5749.114440, best rearrangement setting 12
+Bootstrap[64]: Time 0.007781 seconds, bootstrap likelihood -5745.901936, best rearrangement setting 7
+Bootstrap[65]: Time 0.010691 seconds, bootstrap likelihood -5808.789046, best rearrangement setting 5
+Bootstrap[66]: Time 0.007993 seconds, bootstrap likelihood -5793.538409, best rearrangement setting 5
+Bootstrap[67]: Time 0.008883 seconds, bootstrap likelihood -5770.084980, best rearrangement setting 15
+Bootstrap[68]: Time 0.011482 seconds, bootstrap likelihood -5733.795341, best rearrangement setting 11
+Bootstrap[69]: Time 0.014719 seconds, bootstrap likelihood -5804.138682, best rearrangement setting 5
+Bootstrap[70]: Time 0.010641 seconds, bootstrap likelihood -5813.511737, best rearrangement setting 8
+Bootstrap[71]: Time 0.013154 seconds, bootstrap likelihood -5817.289618, best rearrangement setting 10
+Bootstrap[72]: Time 0.010745 seconds, bootstrap likelihood -5751.723031, best rearrangement setting 11
+Bootstrap[73]: Time 0.011954 seconds, bootstrap likelihood -5718.181513, best rearrangement setting 9
+Bootstrap[74]: Time 0.014518 seconds, bootstrap likelihood -5725.541644, best rearrangement setting 5
+Bootstrap[75]: Time 0.016828 seconds, bootstrap likelihood -5712.938315, best rearrangement setting 8
+Bootstrap[76]: Time 0.011542 seconds, bootstrap likelihood -5776.970207, best rearrangement setting 9
+Bootstrap[77]: Time 0.012887 seconds, bootstrap likelihood -5790.986905, best rearrangement setting 11
+Bootstrap[78]: Time 0.014120 seconds, bootstrap likelihood -5764.178342, best rearrangement setting 15
+Bootstrap[79]: Time 0.014641 seconds, bootstrap likelihood -5762.328137, best rearrangement setting 9
+Bootstrap[80]: Time 0.007871 seconds, bootstrap likelihood -5766.514433, best rearrangement setting 15
+Bootstrap[81]: Time 0.014007 seconds, bootstrap likelihood -5766.767050, best rearrangement setting 7
+Bootstrap[82]: Time 0.010218 seconds, bootstrap likelihood -5776.432899, best rearrangement setting 6
+Bootstrap[83]: Time 0.008158 seconds, bootstrap likelihood -5695.673836, best rearrangement setting 10
+Bootstrap[84]: Time 0.009035 seconds, bootstrap likelihood -5796.347665, best rearrangement setting 11
+Bootstrap[85]: Time 0.015404 seconds, bootstrap likelihood -5793.381553, best rearrangement setting 8
+Bootstrap[86]: Time 0.007830 seconds, bootstrap likelihood -5796.110427, best rearrangement setting 7
+Bootstrap[87]: Time 0.012485 seconds, bootstrap likelihood -5770.579440, best rearrangement setting 7
+Bootstrap[88]: Time 0.008445 seconds, bootstrap likelihood -5790.571367, best rearrangement setting 12
+Bootstrap[89]: Time 0.015132 seconds, bootstrap likelihood -5651.979944, best rearrangement setting 10
+Bootstrap[90]: Time 0.006942 seconds, bootstrap likelihood -5707.804472, best rearrangement setting 8
+Bootstrap[91]: Time 0.006908 seconds, bootstrap likelihood -5848.262678, best rearrangement setting 12
+Bootstrap[92]: Time 0.006952 seconds, bootstrap likelihood -5672.258691, best rearrangement setting 13
+Bootstrap[93]: Time 0.009123 seconds, bootstrap likelihood -5827.934642, best rearrangement setting 15
+Bootstrap[94]: Time 0.008371 seconds, bootstrap likelihood -5759.615140, best rearrangement setting 5
+Bootstrap[95]: Time 0.010160 seconds, bootstrap likelihood -5775.582632, best rearrangement setting 5
+Bootstrap[96]: Time 0.009054 seconds, bootstrap likelihood -5694.356501, best rearrangement setting 13
+Bootstrap[97]: Time 0.014543 seconds, bootstrap likelihood -5746.216264, best rearrangement setting 11
+Bootstrap[98]: Time 0.015018 seconds, bootstrap likelihood -5835.761006, best rearrangement setting 6
+Bootstrap[99]: Time 0.009048 seconds, bootstrap likelihood -5731.205082, best rearrangement setting 14
+Bootstrap[100]: Time 0.009263 seconds, bootstrap likelihood -5798.041972, best rearrangement setting 12
+Bootstrap[101]: Time 0.019116 seconds, bootstrap likelihood -5698.594383, best rearrangement setting 10
+Bootstrap[102]: Time 0.014083 seconds, bootstrap likelihood -5803.892974, best rearrangement setting 8
+Bootstrap[103]: Time 0.008519 seconds, bootstrap likelihood -5769.185107, best rearrangement setting 8
+Bootstrap[104]: Time 0.013371 seconds, bootstrap likelihood -5790.601921, best rearrangement setting 15
+Bootstrap[105]: Time 0.014008 seconds, bootstrap likelihood -5769.608685, best rearrangement setting 7
+Bootstrap[106]: Time 0.009723 seconds, bootstrap likelihood -5764.726744, best rearrangement setting 6
+Bootstrap[107]: Time 0.010857 seconds, bootstrap likelihood -5754.761493, best rearrangement setting 13
+Bootstrap[108]: Time 0.011904 seconds, bootstrap likelihood -5807.081462, best rearrangement setting 14
+Bootstrap[109]: Time 0.011520 seconds, bootstrap likelihood -5774.487988, best rearrangement setting 12
+Bootstrap[110]: Time 0.010368 seconds, bootstrap likelihood -5779.680808, best rearrangement setting 7
+Bootstrap[111]: Time 0.013934 seconds, bootstrap likelihood -5797.604974, best rearrangement setting 15
+Bootstrap[112]: Time 0.009525 seconds, bootstrap likelihood -5783.143715, best rearrangement setting 14
+Bootstrap[113]: Time 0.009752 seconds, bootstrap likelihood -5758.562470, best rearrangement setting 5
+Bootstrap[114]: Time 8.818949 seconds, bootstrap likelihood -5755.392037, best rearrangement setting 6
+Bootstrap[115]: Time 0.009841 seconds, bootstrap likelihood -5785.466093, best rearrangement setting 7
+Bootstrap[116]: Time 0.012617 seconds, bootstrap likelihood -5821.481360, best rearrangement setting 11
+Bootstrap[117]: Time 0.011147 seconds, bootstrap likelihood -5733.622801, best rearrangement setting 8
+Bootstrap[118]: Time 0.012404 seconds, bootstrap likelihood -5812.223637, best rearrangement setting 9
+Bootstrap[119]: Time 0.010158 seconds, bootstrap likelihood -5795.235256, best rearrangement setting 14
+Bootstrap[120]: Time 0.013401 seconds, bootstrap likelihood -5801.408210, best rearrangement setting 12
+Bootstrap[121]: Time 0.012299 seconds, bootstrap likelihood -5755.034160, best rearrangement setting 8
+Bootstrap[122]: Time 0.013981 seconds, bootstrap likelihood -5697.093656, best rearrangement setting 9
+Bootstrap[123]: Time 0.013141 seconds, bootstrap likelihood -5766.661160, best rearrangement setting 6
+Bootstrap[124]: Time 0.014400 seconds, bootstrap likelihood -5788.214572, best rearrangement setting 11
+Bootstrap[125]: Time 0.011355 seconds, bootstrap likelihood -5759.048985, best rearrangement setting 11
+Bootstrap[126]: Time 0.011800 seconds, bootstrap likelihood -5730.744691, best rearrangement setting 12
+Bootstrap[127]: Time 0.010523 seconds, bootstrap likelihood -5772.095069, best rearrangement setting 9
+Bootstrap[128]: Time -9.296557 seconds, bootstrap likelihood -5746.205660, best rearrangement setting 11
+Bootstrap[129]: Time 0.013577 seconds, bootstrap likelihood -5841.019047, best rearrangement setting 5
+Bootstrap[130]: Time 0.014395 seconds, bootstrap likelihood -5782.407532, best rearrangement setting 10
+Bootstrap[131]: Time 0.026627 seconds, bootstrap likelihood -5731.627367, best rearrangement setting 9
+Bootstrap[132]: Time 0.019399 seconds, bootstrap likelihood -5783.405033, best rearrangement setting 14
+Bootstrap[133]: Time 0.012581 seconds, bootstrap likelihood -5788.569762, best rearrangement setting 13
+Bootstrap[134]: Time 0.010722 seconds, bootstrap likelihood -5715.227404, best rearrangement setting 6
+Bootstrap[135]: Time 0.012730 seconds, bootstrap likelihood -5768.756849, best rearrangement setting 11
+Bootstrap[136]: Time 0.009447 seconds, bootstrap likelihood -5806.045100, best rearrangement setting 13
+Bootstrap[137]: Time 0.010094 seconds, bootstrap likelihood -5785.778403, best rearrangement setting 6
+Bootstrap[138]: Time 0.009883 seconds, bootstrap likelihood -5779.932872, best rearrangement setting 15
+Bootstrap[139]: Time 0.010137 seconds, bootstrap likelihood -5756.441932, best rearrangement setting 5
+Bootstrap[140]: Time 0.013465 seconds, bootstrap likelihood -5817.882723, best rearrangement setting 13
+Bootstrap[141]: Time 0.013789 seconds, bootstrap likelihood -5813.636292, best rearrangement setting 5
+Bootstrap[142]: Time 0.013416 seconds, bootstrap likelihood -5762.295690, best rearrangement setting 15
+Bootstrap[143]: Time 0.009219 seconds, bootstrap likelihood -5806.135193, best rearrangement setting 7
+Bootstrap[144]: Time 0.010486 seconds, bootstrap likelihood -5744.699671, best rearrangement setting 13
+Bootstrap[145]: Time 0.011852 seconds, bootstrap likelihood -5787.509003, best rearrangement setting 7
+Bootstrap[146]: Time 0.008316 seconds, bootstrap likelihood -5717.408274, best rearrangement setting 9
+Bootstrap[147]: Time 0.008593 seconds, bootstrap likelihood -5794.831081, best rearrangement setting 12
+Bootstrap[148]: Time 0.018235 seconds, bootstrap likelihood -5770.929696, best rearrangement setting 8
+Bootstrap[149]: Time 0.014478 seconds, bootstrap likelihood -5784.813031, best rearrangement setting 12
+Bootstrap[150]: Time 0.007878 seconds, bootstrap likelihood -5724.121715, best rearrangement setting 14
+Bootstrap[151]: Time 0.012298 seconds, bootstrap likelihood -5732.154307, best rearrangement setting 5
+Bootstrap[152]: Time 0.010059 seconds, bootstrap likelihood -5772.100218, best rearrangement setting 5
+Bootstrap[153]: Time 0.010742 seconds, bootstrap likelihood -5732.541180, best rearrangement setting 13
+Bootstrap[154]: Time 0.011286 seconds, bootstrap likelihood -5701.572259, best rearrangement setting 14
+Bootstrap[155]: Time 0.010390 seconds, bootstrap likelihood -5822.484350, best rearrangement setting 13
+Bootstrap[156]: Time 0.008146 seconds, bootstrap likelihood -5706.695473, best rearrangement setting 11
+Bootstrap[157]: Time 0.008629 seconds, bootstrap likelihood -5706.341047, best rearrangement setting 8
+Bootstrap[158]: Time 0.008767 seconds, bootstrap likelihood -5758.474591, best rearrangement setting 8
+Bootstrap[159]: Time 0.008538 seconds, bootstrap likelihood -5754.484623, best rearrangement setting 5
+Bootstrap[160]: Time 0.012929 seconds, bootstrap likelihood -5785.147745, best rearrangement setting 15
+Bootstrap[161]: Time 0.008611 seconds, bootstrap likelihood -5780.423866, best rearrangement setting 13
+Bootstrap[162]: Time 0.008740 seconds, bootstrap likelihood -5802.698075, best rearrangement setting 13
+Bootstrap[163]: Time 0.009912 seconds, bootstrap likelihood -5767.573393, best rearrangement setting 12
+Bootstrap[164]: Time 0.011903 seconds, bootstrap likelihood -5780.264268, best rearrangement setting 7
+Bootstrap[165]: Time 0.008576 seconds, bootstrap likelihood -5759.734068, best rearrangement setting 13
+Bootstrap[166]: Time 0.009305 seconds, bootstrap likelihood -5840.023778, best rearrangement setting 10
+Bootstrap[167]: Time 0.009167 seconds, bootstrap likelihood -5841.836221, best rearrangement setting 12
+Bootstrap[168]: Time 0.008777 seconds, bootstrap likelihood -5775.157409, best rearrangement setting 14
+Bootstrap[169]: Time 0.008248 seconds, bootstrap likelihood -5832.197066, best rearrangement setting 10
+Bootstrap[170]: Time 0.014901 seconds, bootstrap likelihood -5782.424851, best rearrangement setting 5
+Bootstrap[171]: Time 0.011760 seconds, bootstrap likelihood -5743.776933, best rearrangement setting 11
+Bootstrap[172]: Time 0.011270 seconds, bootstrap likelihood -5728.662353, best rearrangement setting 12
+Bootstrap[173]: Time 0.012769 seconds, bootstrap likelihood -5808.611356, best rearrangement setting 11
+Bootstrap[174]: Time 0.014931 seconds, bootstrap likelihood -5774.869031, best rearrangement setting 15
+Bootstrap[175]: Time 0.015522 seconds, bootstrap likelihood -5771.962574, best rearrangement setting 14
+Bootstrap[176]: Time 0.007839 seconds, bootstrap likelihood -5746.874792, best rearrangement setting 8
+Bootstrap[177]: Time 0.008921 seconds, bootstrap likelihood -5788.821312, best rearrangement setting 8
+Bootstrap[178]: Time 0.010886 seconds, bootstrap likelihood -5820.036967, best rearrangement setting 14
+Bootstrap[179]: Time 0.011800 seconds, bootstrap likelihood -5825.098014, best rearrangement setting 5
+Bootstrap[180]: Time 0.011386 seconds, bootstrap likelihood -5839.087984, best rearrangement setting 12
+Bootstrap[181]: Time 0.012425 seconds, bootstrap likelihood -5822.010144, best rearrangement setting 14
+Bootstrap[182]: Time 0.012549 seconds, bootstrap likelihood -5788.922404, best rearrangement setting 7
+Bootstrap[183]: Time 0.010721 seconds, bootstrap likelihood -5800.564324, best rearrangement setting 11
+Bootstrap[184]: Time 0.011892 seconds, bootstrap likelihood -5781.668823, best rearrangement setting 15
+Bootstrap[185]: Time 0.009789 seconds, bootstrap likelihood -5775.662939, best rearrangement setting 8
+Bootstrap[186]: Time 0.010047 seconds, bootstrap likelihood -5753.085227, best rearrangement setting 13
+Bootstrap[187]: Time 0.010006 seconds, bootstrap likelihood -5733.324365, best rearrangement setting 8
+Bootstrap[188]: Time 0.011371 seconds, bootstrap likelihood -5787.905738, best rearrangement setting 12
+Bootstrap[189]: Time 0.015338 seconds, bootstrap likelihood -5784.290165, best rearrangement setting 11
+Bootstrap[190]: Time 0.014880 seconds, bootstrap likelihood -5763.011543, best rearrangement setting 15
+Bootstrap[191]: Time 0.011576 seconds, bootstrap likelihood -5769.002073, best rearrangement setting 8
+Bootstrap[192]: Time 0.015690 seconds, bootstrap likelihood -5770.757581, best rearrangement setting 8
+Bootstrap[193]: Time 0.009176 seconds, bootstrap likelihood -5733.080091, best rearrangement setting 10
+Bootstrap[194]: Time 0.016245 seconds, bootstrap likelihood -5795.178309, best rearrangement setting 8
+Bootstrap[195]: Time 0.012449 seconds, bootstrap likelihood -5729.345294, best rearrangement setting 7
+Bootstrap[196]: Time 0.014393 seconds, bootstrap likelihood -5808.042168, best rearrangement setting 11
+Bootstrap[197]: Time 0.009631 seconds, bootstrap likelihood -5714.591403, best rearrangement setting 8
+Bootstrap[198]: Time 0.008897 seconds, bootstrap likelihood -5755.292792, best rearrangement setting 15
+Bootstrap[199]: Time 0.013082 seconds, bootstrap likelihood -5735.962603, best rearrangement setting 8
+Bootstrap[200]: Time 0.013448 seconds, bootstrap likelihood -5812.994929, best rearrangement setting 12
+Bootstrap[201]: Time 0.012407 seconds, bootstrap likelihood -5810.050887, best rearrangement setting 10
+Bootstrap[202]: Time 0.011319 seconds, bootstrap likelihood -5816.139716, best rearrangement setting 12
+Bootstrap[203]: Time 0.010896 seconds, bootstrap likelihood -5685.600071, best rearrangement setting 9
+Bootstrap[204]: Time 0.009861 seconds, bootstrap likelihood -5790.467469, best rearrangement setting 7
+Bootstrap[205]: Time 0.012040 seconds, bootstrap likelihood -5719.140635, best rearrangement setting 8
+Bootstrap[206]: Time 0.012190 seconds, bootstrap likelihood -5794.460382, best rearrangement setting 15
+Bootstrap[207]: Time 0.009487 seconds, bootstrap likelihood -5750.487247, best rearrangement setting 10
+Bootstrap[208]: Time 0.011797 seconds, bootstrap likelihood -5756.286212, best rearrangement setting 15
+Bootstrap[209]: Time 0.008993 seconds, bootstrap likelihood -5765.996109, best rearrangement setting 15
+Bootstrap[210]: Time 0.009015 seconds, bootstrap likelihood -5764.829677, best rearrangement setting 8
+Bootstrap[211]: Time 0.009540 seconds, bootstrap likelihood -5776.331193, best rearrangement setting 8
+Bootstrap[212]: Time 0.008868 seconds, bootstrap likelihood -5829.134091, best rearrangement setting 5
+Bootstrap[213]: Time 0.009636 seconds, bootstrap likelihood -5812.989859, best rearrangement setting 6
+Bootstrap[214]: Time 0.008671 seconds, bootstrap likelihood -5738.889616, best rearrangement setting 13
+Bootstrap[215]: Time 0.012431 seconds, bootstrap likelihood -5761.112274, best rearrangement setting 6
+Bootstrap[216]: Time 0.011592 seconds, bootstrap likelihood -5773.472394, best rearrangement setting 13
+Bootstrap[217]: Time 0.013724 seconds, bootstrap likelihood -5732.893387, best rearrangement setting 8
+Bootstrap[218]: Time 0.012175 seconds, bootstrap likelihood -5780.532366, best rearrangement setting 12
+Bootstrap[219]: Time 0.008964 seconds, bootstrap likelihood -5778.598144, best rearrangement setting 6
+Bootstrap[220]: Time 0.010923 seconds, bootstrap likelihood -5776.442505, best rearrangement setting 8
+Bootstrap[221]: Time 0.009056 seconds, bootstrap likelihood -5873.177461, best rearrangement setting 13
+Bootstrap[222]: Time 0.009589 seconds, bootstrap likelihood -5776.408612, best rearrangement setting 6
+Bootstrap[223]: Time 0.010908 seconds, bootstrap likelihood -5745.748512, best rearrangement setting 10
+Bootstrap[224]: Time 0.013178 seconds, bootstrap likelihood -5776.298979, best rearrangement setting 11
+Bootstrap[225]: Time 0.011806 seconds, bootstrap likelihood -5736.428604, best rearrangement setting 13
+Bootstrap[226]: Time 0.010963 seconds, bootstrap likelihood -5788.706012, best rearrangement setting 7
+Bootstrap[227]: Time 0.013938 seconds, bootstrap likelihood -5709.970983, best rearrangement setting 9
+Bootstrap[228]: Time 0.009209 seconds, bootstrap likelihood -5854.800092, best rearrangement setting 13
+Bootstrap[229]: Time 0.011902 seconds, bootstrap likelihood -5822.555502, best rearrangement setting 9
+Bootstrap[230]: Time 0.009338 seconds, bootstrap likelihood -5830.841796, best rearrangement setting 15
+Bootstrap[231]: Time 0.009515 seconds, bootstrap likelihood -5775.358444, best rearrangement setting 12
+Bootstrap[232]: Time 0.011335 seconds, bootstrap likelihood -5841.909272, best rearrangement setting 15
+Bootstrap[233]: Time 0.009990 seconds, bootstrap likelihood -5756.802676, best rearrangement setting 12
+Bootstrap[234]: Time 0.009908 seconds, bootstrap likelihood -5782.922112, best rearrangement setting 6
+Bootstrap[235]: Time 0.009894 seconds, bootstrap likelihood -5751.014616, best rearrangement setting 15
+Bootstrap[236]: Time 0.008850 seconds, bootstrap likelihood -5706.327916, best rearrangement setting 9
+Bootstrap[237]: Time 0.011496 seconds, bootstrap likelihood -5803.148102, best rearrangement setting 5
+Bootstrap[238]: Time 0.011152 seconds, bootstrap likelihood -5849.157293, best rearrangement setting 11
+Bootstrap[239]: Time 0.009765 seconds, bootstrap likelihood -5768.432185, best rearrangement setting 14
+Bootstrap[240]: Time 0.011544 seconds, bootstrap likelihood -5743.490172, best rearrangement setting 13
+Bootstrap[241]: Time 0.009267 seconds, bootstrap likelihood -5723.866328, best rearrangement setting 13
+Bootstrap[242]: Time 0.008589 seconds, bootstrap likelihood -5790.534833, best rearrangement setting 9
+Bootstrap[243]: Time 0.015923 seconds, bootstrap likelihood -5770.749747, best rearrangement setting 14
+Bootstrap[244]: Time 0.013110 seconds, bootstrap likelihood -5760.108438, best rearrangement setting 5
+Bootstrap[245]: Time 0.008115 seconds, bootstrap likelihood -5733.836915, best rearrangement setting 6
+Bootstrap[246]: Time 0.009252 seconds, bootstrap likelihood -5735.549660, best rearrangement setting 5
+Bootstrap[247]: Time 0.010585 seconds, bootstrap likelihood -5775.969229, best rearrangement setting 13
+Bootstrap[248]: Time 0.009953 seconds, bootstrap likelihood -5725.443945, best rearrangement setting 10
+Bootstrap[249]: Time 0.009033 seconds, bootstrap likelihood -5886.084362, best rearrangement setting 7
+Bootstrap[250]: Time 0.011511 seconds, bootstrap likelihood -5797.882620, best rearrangement setting 7
+Bootstrap[251]: Time 0.016243 seconds, bootstrap likelihood -5755.399664, best rearrangement setting 15
+Bootstrap[252]: Time 0.011309 seconds, bootstrap likelihood -5728.291131, best rearrangement setting 6
+Bootstrap[253]: Time 0.009915 seconds, bootstrap likelihood -5762.580613, best rearrangement setting 9
+Bootstrap[254]: Time 0.017139 seconds, bootstrap likelihood -5797.856892, best rearrangement setting 9
+Bootstrap[255]: Time 0.012255 seconds, bootstrap likelihood -5771.693163, best rearrangement setting 8
+Bootstrap[256]: Time 0.012746 seconds, bootstrap likelihood -5805.349357, best rearrangement setting 15
+Bootstrap[257]: Time 0.012485 seconds, bootstrap likelihood -5734.322022, best rearrangement setting 9
+Bootstrap[258]: Time 0.008604 seconds, bootstrap likelihood -5743.661691, best rearrangement setting 11
+Bootstrap[259]: Time 0.017123 seconds, bootstrap likelihood -5775.322901, best rearrangement setting 12
+Bootstrap[260]: Time 0.008952 seconds, bootstrap likelihood -5828.968925, best rearrangement setting 6
+Bootstrap[261]: Time 0.012476 seconds, bootstrap likelihood -5831.596219, best rearrangement setting 5
+Bootstrap[262]: Time 0.009715 seconds, bootstrap likelihood -5781.077572, best rearrangement setting 10
+Bootstrap[263]: Time 0.011297 seconds, bootstrap likelihood -5733.851964, best rearrangement setting 13
+Bootstrap[264]: Time 0.011931 seconds, bootstrap likelihood -5766.763033, best rearrangement setting 11
+Bootstrap[265]: Time 0.012690 seconds, bootstrap likelihood -5807.188901, best rearrangement setting 10
+Bootstrap[266]: Time 0.012646 seconds, bootstrap likelihood -5775.117643, best rearrangement setting 7
+Bootstrap[267]: Time 0.010680 seconds, bootstrap likelihood -5808.842619, best rearrangement setting 11
+Bootstrap[268]: Time 0.014105 seconds, bootstrap likelihood -5818.039922, best rearrangement setting 12
+Bootstrap[269]: Time 0.010459 seconds, bootstrap likelihood -5743.006481, best rearrangement setting 14
+Bootstrap[270]: Time 0.011025 seconds, bootstrap likelihood -5737.338538, best rearrangement setting 6
+Bootstrap[271]: Time 0.013837 seconds, bootstrap likelihood -5754.695921, best rearrangement setting 11
+Bootstrap[272]: Time 0.009361 seconds, bootstrap likelihood -5711.315359, best rearrangement setting 5
+Bootstrap[273]: Time 0.010164 seconds, bootstrap likelihood -5783.846509, best rearrangement setting 10
+Bootstrap[274]: Time 0.008913 seconds, bootstrap likelihood -5765.256802, best rearrangement setting 9
+Bootstrap[275]: Time 0.010622 seconds, bootstrap likelihood -5744.238927, best rearrangement setting 12
+Bootstrap[276]: Time 0.014130 seconds, bootstrap likelihood -5779.451718, best rearrangement setting 10
+Bootstrap[277]: Time 0.012372 seconds, bootstrap likelihood -5822.119768, best rearrangement setting 8
+Bootstrap[278]: Time 0.013292 seconds, bootstrap likelihood -5655.333938, best rearrangement setting 14
+Bootstrap[279]: Time 0.012628 seconds, bootstrap likelihood -5796.008869, best rearrangement setting 5
+Bootstrap[280]: Time 0.013317 seconds, bootstrap likelihood -5772.308144, best rearrangement setting 7
+Bootstrap[281]: Time 0.012228 seconds, bootstrap likelihood -5787.769445, best rearrangement setting 10
+Bootstrap[282]: Time 0.013729 seconds, bootstrap likelihood -5753.768033, best rearrangement setting 12
+Bootstrap[283]: Time 0.012809 seconds, bootstrap likelihood -5777.416584, best rearrangement setting 7
+Bootstrap[284]: Time 0.012212 seconds, bootstrap likelihood -5721.557534, best rearrangement setting 5
+Bootstrap[285]: Time 0.012758 seconds, bootstrap likelihood -5789.786202, best rearrangement setting 6
+Bootstrap[286]: Time 0.009788 seconds, bootstrap likelihood -5703.164526, best rearrangement setting 15
+Bootstrap[287]: Time 0.009280 seconds, bootstrap likelihood -5731.648622, best rearrangement setting 5
+Bootstrap[288]: Time 0.010339 seconds, bootstrap likelihood -5808.016453, best rearrangement setting 13
+Bootstrap[289]: Time 0.008353 seconds, bootstrap likelihood -5820.059351, best rearrangement setting 6
+Bootstrap[290]: Time 0.012255 seconds, bootstrap likelihood -5809.873631, best rearrangement setting 7
+Bootstrap[291]: Time 0.010992 seconds, bootstrap likelihood -5743.678267, best rearrangement setting 11
+Bootstrap[292]: Time 0.046896 seconds, bootstrap likelihood -5713.382091, best rearrangement setting 6
+Bootstrap[293]: Time 0.047414 seconds, bootstrap likelihood -5774.364959, best rearrangement setting 8
+Bootstrap[294]: Time 0.048056 seconds, bootstrap likelihood -5770.700510, best rearrangement setting 12
+Bootstrap[295]: Time 0.048782 seconds, bootstrap likelihood -5822.141522, best rearrangement setting 15
+Bootstrap[296]: Time 0.048651 seconds, bootstrap likelihood -5806.752296, best rearrangement setting 14
+Bootstrap[297]: Time 0.047505 seconds, bootstrap likelihood -5753.162044, best rearrangement setting 10
+Bootstrap[298]: Time 0.010328 seconds, bootstrap likelihood -5774.332318, best rearrangement setting 13
+Bootstrap[299]: Time 0.009317 seconds, bootstrap likelihood -5766.120146, best rearrangement setting 13
+Bootstrap[300]: Time 0.008971 seconds, bootstrap likelihood -5789.337599, best rearrangement setting 11
+Bootstrap[301]: Time 0.010242 seconds, bootstrap likelihood -5766.597430, best rearrangement setting 15
+Bootstrap[302]: Time 0.009119 seconds, bootstrap likelihood -5762.656336, best rearrangement setting 13
+Bootstrap[303]: Time 0.010411 seconds, bootstrap likelihood -5738.568213, best rearrangement setting 11
+Bootstrap[304]: Time 0.009011 seconds, bootstrap likelihood -5795.915870, best rearrangement setting 9
+Bootstrap[305]: Time 0.009605 seconds, bootstrap likelihood -5748.092574, best rearrangement setting 5
+Bootstrap[306]: Time 0.015983 seconds, bootstrap likelihood -5749.178675, best rearrangement setting 12
+Bootstrap[307]: Time 0.008914 seconds, bootstrap likelihood -5746.662974, best rearrangement setting 9
+Bootstrap[308]: Time 0.012492 seconds, bootstrap likelihood -5757.856797, best rearrangement setting 11
+Bootstrap[309]: Time 0.008693 seconds, bootstrap likelihood -5777.047193, best rearrangement setting 9
+Bootstrap[310]: Time 0.010507 seconds, bootstrap likelihood -5766.205286, best rearrangement setting 7
+Bootstrap[311]: Time 0.011586 seconds, bootstrap likelihood -5763.857738, best rearrangement setting 7
+Bootstrap[312]: Time 0.012751 seconds, bootstrap likelihood -5752.857005, best rearrangement setting 8
+Bootstrap[313]: Time 0.014313 seconds, bootstrap likelihood -5741.204414, best rearrangement setting 13
+Bootstrap[314]: Time 0.015841 seconds, bootstrap likelihood -5745.230036, best rearrangement setting 8
+Bootstrap[315]: Time 0.014852 seconds, bootstrap likelihood -5795.749591, best rearrangement setting 5
+Bootstrap[316]: Time 0.015499 seconds, bootstrap likelihood -5718.866931, best rearrangement setting 10
+Bootstrap[317]: Time 0.011181 seconds, bootstrap likelihood -5766.165981, best rearrangement setting 10
+Bootstrap[318]: Time 0.011624 seconds, bootstrap likelihood -5829.927247, best rearrangement setting 14
+Bootstrap[319]: Time 0.010689 seconds, bootstrap likelihood -5807.533543, best rearrangement setting 10
+Bootstrap[320]: Time 0.009172 seconds, bootstrap likelihood -5785.767899, best rearrangement setting 13
+Bootstrap[321]: Time 0.013549 seconds, bootstrap likelihood -5744.677480, best rearrangement setting 13
+Bootstrap[322]: Time 0.009386 seconds, bootstrap likelihood -5749.319768, best rearrangement setting 13
+Bootstrap[323]: Time 0.009821 seconds, bootstrap likelihood -5728.235541, best rearrangement setting 14
+Bootstrap[324]: Time 0.009602 seconds, bootstrap likelihood -5752.975783, best rearrangement setting 12
+Bootstrap[325]: Time 0.011045 seconds, bootstrap likelihood -5820.542965, best rearrangement setting 9
+Bootstrap[326]: Time 0.009373 seconds, bootstrap likelihood -5745.668282, best rearrangement setting 8
+Bootstrap[327]: Time 0.009670 seconds, bootstrap likelihood -5795.083951, best rearrangement setting 7
+Bootstrap[328]: Time 0.021505 seconds, bootstrap likelihood -5849.542841, best rearrangement setting 9
+Bootstrap[329]: Time 0.022060 seconds, bootstrap likelihood -5792.908412, best rearrangement setting 8
+Bootstrap[330]: Time 0.021249 seconds, bootstrap likelihood -5800.062005, best rearrangement setting 8
+Bootstrap[331]: Time 0.010619 seconds, bootstrap likelihood -5710.597103, best rearrangement setting 13
+Bootstrap[332]: Time 0.010298 seconds, bootstrap likelihood -5734.118340, best rearrangement setting 5
+Bootstrap[333]: Time 0.012434 seconds, bootstrap likelihood -5769.080104, best rearrangement setting 9
+Bootstrap[334]: Time 0.010218 seconds, bootstrap likelihood -5755.125757, best rearrangement setting 11
+Bootstrap[335]: Time 0.011453 seconds, bootstrap likelihood -5751.917700, best rearrangement setting 13
+Bootstrap[336]: Time 0.010928 seconds, bootstrap likelihood -5773.751222, best rearrangement setting 14
+Bootstrap[337]: Time 0.012030 seconds, bootstrap likelihood -5787.848239, best rearrangement setting 6
+Bootstrap[338]: Time 0.011257 seconds, bootstrap likelihood -5782.058033, best rearrangement setting 7
+Bootstrap[339]: Time 0.012840 seconds, bootstrap likelihood -5806.714493, best rearrangement setting 6
+Bootstrap[340]: Time 0.012575 seconds, bootstrap likelihood -5801.120005, best rearrangement setting 15
+Bootstrap[341]: Time 0.011741 seconds, bootstrap likelihood -5831.260296, best rearrangement setting 5
+Bootstrap[342]: Time 0.009620 seconds, bootstrap likelihood -5781.836920, best rearrangement setting 13
+Bootstrap[343]: Time 0.010080 seconds, bootstrap likelihood -5789.611894, best rearrangement setting 5
+Bootstrap[344]: Time 0.011568 seconds, bootstrap likelihood -5721.889247, best rearrangement setting 12
+Bootstrap[345]: Time 0.011909 seconds, bootstrap likelihood -5763.604175, best rearrangement setting 11
+Bootstrap[346]: Time 0.012022 seconds, bootstrap likelihood -5740.701302, best rearrangement setting 6
+Bootstrap[347]: Time 0.009936 seconds, bootstrap likelihood -5819.763891, best rearrangement setting 12
+Bootstrap[348]: Time 0.011942 seconds, bootstrap likelihood -5779.204914, best rearrangement setting 5
+Bootstrap[349]: Time 0.010928 seconds, bootstrap likelihood -5812.635142, best rearrangement setting 7
+Bootstrap[350]: Time 0.018251 seconds, bootstrap likelihood -5801.107078, best rearrangement setting 6
+Bootstrap[351]: Time 0.010971 seconds, bootstrap likelihood -5769.224223, best rearrangement setting 6
+Bootstrap[352]: Time 0.009680 seconds, bootstrap likelihood -5717.739844, best rearrangement setting 7
+Bootstrap[353]: Time 0.009762 seconds, bootstrap likelihood -5811.632341, best rearrangement setting 7
+Bootstrap[354]: Time 0.007976 seconds, bootstrap likelihood -5769.453578, best rearrangement setting 11
+Bootstrap[355]: Time 0.009221 seconds, bootstrap likelihood -5774.849846, best rearrangement setting 14
+Bootstrap[356]: Time 0.008606 seconds, bootstrap likelihood -5753.792013, best rearrangement setting 15
+Bootstrap[357]: Time 0.008977 seconds, bootstrap likelihood -5761.442289, best rearrangement setting 11
+Bootstrap[358]: Time 0.008785 seconds, bootstrap likelihood -5752.457750, best rearrangement setting 14
+Bootstrap[359]: Time 0.008809 seconds, bootstrap likelihood -5795.794471, best rearrangement setting 6
+Bootstrap[360]: Time 0.011565 seconds, bootstrap likelihood -5827.076054, best rearrangement setting 6
+Bootstrap[361]: Time 0.010890 seconds, bootstrap likelihood -5704.815692, best rearrangement setting 10
+Bootstrap[362]: Time 0.008397 seconds, bootstrap likelihood -5751.275705, best rearrangement setting 8
+Bootstrap[363]: Time 0.009178 seconds, bootstrap likelihood -5759.246877, best rearrangement setting 10
+Bootstrap[364]: Time 0.011161 seconds, bootstrap likelihood -5766.333464, best rearrangement setting 9
+Bootstrap[365]: Time 0.010986 seconds, bootstrap likelihood -5766.027091, best rearrangement setting 10
+Bootstrap[366]: Time 0.013754 seconds, bootstrap likelihood -5825.754485, best rearrangement setting 8
+Bootstrap[367]: Time 0.010214 seconds, bootstrap likelihood -5763.262908, best rearrangement setting 5
+Bootstrap[368]: Time 0.013206 seconds, bootstrap likelihood -5775.463047, best rearrangement setting 11
+Bootstrap[369]: Time 0.014015 seconds, bootstrap likelihood -5778.419488, best rearrangement setting 13
+Bootstrap[370]: Time 0.011145 seconds, bootstrap likelihood -5704.992756, best rearrangement setting 13
+Bootstrap[371]: Time 0.012666 seconds, bootstrap likelihood -5817.167754, best rearrangement setting 12
+Bootstrap[372]: Time 0.010751 seconds, bootstrap likelihood -5766.943250, best rearrangement setting 10
+Bootstrap[373]: Time 0.009598 seconds, bootstrap likelihood -5766.576982, best rearrangement setting 15
+Bootstrap[374]: Time 0.010335 seconds, bootstrap likelihood -5766.754891, best rearrangement setting 5
+Bootstrap[375]: Time 0.014120 seconds, bootstrap likelihood -5775.198410, best rearrangement setting 15
+Bootstrap[376]: Time 0.011970 seconds, bootstrap likelihood -5726.837597, best rearrangement setting 7
+Bootstrap[377]: Time 0.009432 seconds, bootstrap likelihood -5730.479744, best rearrangement setting 12
+Bootstrap[378]: Time 0.009607 seconds, bootstrap likelihood -5794.527487, best rearrangement setting 13
+Bootstrap[379]: Time 0.012022 seconds, bootstrap likelihood -5833.391855, best rearrangement setting 9
+Bootstrap[380]: Time 0.012421 seconds, bootstrap likelihood -5805.863139, best rearrangement setting 10
+Bootstrap[381]: Time 0.014088 seconds, bootstrap likelihood -5769.143524, best rearrangement setting 6
+Bootstrap[382]: Time 0.008939 seconds, bootstrap likelihood -5702.114490, best rearrangement setting 8
+Bootstrap[383]: Time 0.010440 seconds, bootstrap likelihood -5676.434350, best rearrangement setting 15
+Bootstrap[384]: Time 0.012943 seconds, bootstrap likelihood -5727.824052, best rearrangement setting 10
+Bootstrap[385]: Time 0.010717 seconds, bootstrap likelihood -5794.606633, best rearrangement setting 10
+Bootstrap[386]: Time 0.012193 seconds, bootstrap likelihood -5760.239898, best rearrangement setting 15
+Bootstrap[387]: Time 0.010154 seconds, bootstrap likelihood -5745.604483, best rearrangement setting 12
+Bootstrap[388]: Time 0.011114 seconds, bootstrap likelihood -5754.455991, best rearrangement setting 10
+Bootstrap[389]: Time 0.010249 seconds, bootstrap likelihood -5859.470595, best rearrangement setting 6
+Bootstrap[390]: Time 0.014771 seconds, bootstrap likelihood -5872.728622, best rearrangement setting 14
+Bootstrap[391]: Time 0.009474 seconds, bootstrap likelihood -5748.321148, best rearrangement setting 13
+Bootstrap[392]: Time 0.010247 seconds, bootstrap likelihood -5755.882582, best rearrangement setting 7
+Bootstrap[393]: Time 0.008602 seconds, bootstrap likelihood -5789.887544, best rearrangement setting 13
+Bootstrap[394]: Time 0.008656 seconds, bootstrap likelihood -5853.772401, best rearrangement setting 15
+Bootstrap[395]: Time 0.011136 seconds, bootstrap likelihood -5722.005725, best rearrangement setting 8
+Bootstrap[396]: Time 0.010328 seconds, bootstrap likelihood -5731.928340, best rearrangement setting 7
+Bootstrap[397]: Time 0.011906 seconds, bootstrap likelihood -5832.389534, best rearrangement setting 11
+Bootstrap[398]: Time 0.013738 seconds, bootstrap likelihood -5716.088495, best rearrangement setting 11
+Bootstrap[399]: Time 0.010138 seconds, bootstrap likelihood -5747.285918, best rearrangement setting 8
+Bootstrap[400]: Time 0.013164 seconds, bootstrap likelihood -5839.873912, best rearrangement setting 5
+Bootstrap[401]: Time 0.010752 seconds, bootstrap likelihood -5749.363782, best rearrangement setting 15
+Bootstrap[402]: Time 0.014324 seconds, bootstrap likelihood -5762.524423, best rearrangement setting 5
+Bootstrap[403]: Time 0.013051 seconds, bootstrap likelihood -5719.451233, best rearrangement setting 5
+Bootstrap[404]: Time 0.010850 seconds, bootstrap likelihood -5781.928230, best rearrangement setting 6
+Bootstrap[405]: Time 0.009520 seconds, bootstrap likelihood -5767.629859, best rearrangement setting 15
+Bootstrap[406]: Time 0.009698 seconds, bootstrap likelihood -5787.801922, best rearrangement setting 9
+Bootstrap[407]: Time 0.011720 seconds, bootstrap likelihood -5710.613238, best rearrangement setting 12
+Bootstrap[408]: Time 0.014749 seconds, bootstrap likelihood -5809.545081, best rearrangement setting 9
+Bootstrap[409]: Time 0.009598 seconds, bootstrap likelihood -5818.318488, best rearrangement setting 13
+Bootstrap[410]: Time 0.013896 seconds, bootstrap likelihood -5730.145939, best rearrangement setting 15
+Bootstrap[411]: Time 0.011619 seconds, bootstrap likelihood -5787.863714, best rearrangement setting 14
+Bootstrap[412]: Time 0.012192 seconds, bootstrap likelihood -5826.203233, best rearrangement setting 7
+Bootstrap[413]: Time 0.009680 seconds, bootstrap likelihood -5784.854570, best rearrangement setting 5
+Bootstrap[414]: Time 0.008638 seconds, bootstrap likelihood -5752.284672, best rearrangement setting 6
+Bootstrap[415]: Time 0.014610 seconds, bootstrap likelihood -5750.553352, best rearrangement setting 9
+Bootstrap[416]: Time 0.008138 seconds, bootstrap likelihood -5814.654837, best rearrangement setting 6
+Bootstrap[417]: Time 0.013430 seconds, bootstrap likelihood -5797.340826, best rearrangement setting 10
+Bootstrap[418]: Time 0.009402 seconds, bootstrap likelihood -5727.569923, best rearrangement setting 15
+Bootstrap[419]: Time 0.008793 seconds, bootstrap likelihood -5772.318724, best rearrangement setting 14
+Bootstrap[420]: Time 0.015546 seconds, bootstrap likelihood -5741.193846, best rearrangement setting 5
+Bootstrap[421]: Time 0.012260 seconds, bootstrap likelihood -5808.826671, best rearrangement setting 8
+Bootstrap[422]: Time 0.008093 seconds, bootstrap likelihood -5755.007222, best rearrangement setting 9
+Bootstrap[423]: Time 0.007391 seconds, bootstrap likelihood -5796.099564, best rearrangement setting 14
+Bootstrap[424]: Time 0.008152 seconds, bootstrap likelihood -5754.366574, best rearrangement setting 8
+Bootstrap[425]: Time 0.010369 seconds, bootstrap likelihood -5752.776698, best rearrangement setting 6
+Bootstrap[426]: Time 0.010085 seconds, bootstrap likelihood -5777.199071, best rearrangement setting 7
+Bootstrap[427]: Time 0.009724 seconds, bootstrap likelihood -5826.950918, best rearrangement setting 5
+Bootstrap[428]: Time 0.012213 seconds, bootstrap likelihood -5800.517746, best rearrangement setting 9
+Bootstrap[429]: Time 0.012343 seconds, bootstrap likelihood -5745.955781, best rearrangement setting 15
+Bootstrap[430]: Time 0.016007 seconds, bootstrap likelihood -5793.543407, best rearrangement setting 14
+Bootstrap[431]: Time 0.019251 seconds, bootstrap likelihood -5788.517630, best rearrangement setting 14
+Bootstrap[432]: Time 0.013252 seconds, bootstrap likelihood -5786.647175, best rearrangement setting 8
+Bootstrap[433]: Time 0.015676 seconds, bootstrap likelihood -5765.084573, best rearrangement setting 13
+Bootstrap[434]: Time 0.011961 seconds, bootstrap likelihood -5751.959981, best rearrangement setting 11
+Bootstrap[435]: Time 0.014854 seconds, bootstrap likelihood -5796.098366, best rearrangement setting 8
+Bootstrap[436]: Time 0.008276 seconds, bootstrap likelihood -5793.485168, best rearrangement setting 11
+Bootstrap[437]: Time 0.011941 seconds, bootstrap likelihood -5779.359051, best rearrangement setting 15
+Bootstrap[438]: Time 0.012149 seconds, bootstrap likelihood -5727.019285, best rearrangement setting 15
+Bootstrap[439]: Time 0.010424 seconds, bootstrap likelihood -5741.834171, best rearrangement setting 13
+Bootstrap[440]: Time 0.013168 seconds, bootstrap likelihood -5738.160328, best rearrangement setting 15
+Bootstrap[441]: Time 0.014182 seconds, bootstrap likelihood -5766.459576, best rearrangement setting 14
+Bootstrap[442]: Time 0.009049 seconds, bootstrap likelihood -5801.673023, best rearrangement setting 6
+Bootstrap[443]: Time 0.011842 seconds, bootstrap likelihood -5819.459099, best rearrangement setting 7
+Bootstrap[444]: Time 0.011490 seconds, bootstrap likelihood -5866.974208, best rearrangement setting 13
+Bootstrap[445]: Time 0.009312 seconds, bootstrap likelihood -5762.535930, best rearrangement setting 14
+Bootstrap[446]: Time 0.012167 seconds, bootstrap likelihood -5755.787604, best rearrangement setting 13
+Bootstrap[447]: Time 0.010057 seconds, bootstrap likelihood -5814.318747, best rearrangement setting 11
+Bootstrap[448]: Time 0.011056 seconds, bootstrap likelihood -5739.683683, best rearrangement setting 8
+Bootstrap[449]: Time 0.011587 seconds, bootstrap likelihood -5728.546982, best rearrangement setting 10
+Bootstrap[450]: Time 0.010622 seconds, bootstrap likelihood -5774.457361, best rearrangement setting 9
+Bootstrap[451]: Time 0.023136 seconds, bootstrap likelihood -5792.588772, best rearrangement setting 9
+Bootstrap[452]: Time 0.022022 seconds, bootstrap likelihood -5740.589943, best rearrangement setting 14
+Bootstrap[453]: Time 0.029452 seconds, bootstrap likelihood -5738.873451, best rearrangement setting 10
+Bootstrap[454]: Time 0.023537 seconds, bootstrap likelihood -5787.928263, best rearrangement setting 12
+Bootstrap[455]: Time 0.023783 seconds, bootstrap likelihood -5780.193932, best rearrangement setting 11
+Bootstrap[456]: Time 0.021192 seconds, bootstrap likelihood -5837.061659, best rearrangement setting 7
+Bootstrap[457]: Time 0.020662 seconds, bootstrap likelihood -5752.140076, best rearrangement setting 7
+Bootstrap[458]: Time 0.021445 seconds, bootstrap likelihood -5756.288954, best rearrangement setting 15
+Bootstrap[459]: Time 0.020016 seconds, bootstrap likelihood -5765.371732, best rearrangement setting 8
+Bootstrap[460]: Time 0.020142 seconds, bootstrap likelihood -5801.396962, best rearrangement setting 6
+Bootstrap[461]: Time 0.019755 seconds, bootstrap likelihood -5718.378884, best rearrangement setting 5
+Bootstrap[462]: Time 0.020922 seconds, bootstrap likelihood -5719.735368, best rearrangement setting 8
+Bootstrap[463]: Time 0.026297 seconds, bootstrap likelihood -5783.141873, best rearrangement setting 10
+Bootstrap[464]: Time 0.009258 seconds, bootstrap likelihood -5820.893309, best rearrangement setting 9
+Bootstrap[465]: Time 0.009831 seconds, bootstrap likelihood -5769.991655, best rearrangement setting 8
+Bootstrap[466]: Time 0.009160 seconds, bootstrap likelihood -5746.262067, best rearrangement setting 11
+Bootstrap[467]: Time 0.008994 seconds, bootstrap likelihood -5728.700213, best rearrangement setting 13
+Bootstrap[468]: Time 0.009897 seconds, bootstrap likelihood -5824.682002, best rearrangement setting 10
+Bootstrap[469]: Time 0.009131 seconds, bootstrap likelihood -5798.174869, best rearrangement setting 15
+Bootstrap[470]: Time 0.009579 seconds, bootstrap likelihood -5789.752192, best rearrangement setting 10
+Bootstrap[471]: Time 0.012436 seconds, bootstrap likelihood -5739.369086, best rearrangement setting 7
+Bootstrap[472]: Time 0.011411 seconds, bootstrap likelihood -5740.228164, best rearrangement setting 14
+Bootstrap[473]: Time 0.011365 seconds, bootstrap likelihood -5739.636858, best rearrangement setting 11
+Bootstrap[474]: Time 0.011684 seconds, bootstrap likelihood -5671.016514, best rearrangement setting 10
+Bootstrap[475]: Time 0.012792 seconds, bootstrap likelihood -5850.130654, best rearrangement setting 8
+Bootstrap[476]: Time 0.008833 seconds, bootstrap likelihood -5779.422447, best rearrangement setting 15
+Bootstrap[477]: Time 0.008738 seconds, bootstrap likelihood -5806.203693, best rearrangement setting 9
+Bootstrap[478]: Time 0.012317 seconds, bootstrap likelihood -5787.937363, best rearrangement setting 9
+Bootstrap[479]: Time 0.014687 seconds, bootstrap likelihood -5781.612315, best rearrangement setting 7
+Bootstrap[480]: Time 0.012863 seconds, bootstrap likelihood -5827.256637, best rearrangement setting 9
+Bootstrap[481]: Time 0.010057 seconds, bootstrap likelihood -5792.353463, best rearrangement setting 10
+Bootstrap[482]: Time 0.012409 seconds, bootstrap likelihood -5749.977285, best rearrangement setting 6
+Bootstrap[483]: Time 0.010667 seconds, bootstrap likelihood -5708.584979, best rearrangement setting 6
+Bootstrap[484]: Time 0.012968 seconds, bootstrap likelihood -5792.612604, best rearrangement setting 8
+Bootstrap[485]: Time 0.010551 seconds, bootstrap likelihood -5740.864519, best rearrangement setting 8
+Bootstrap[486]: Time 0.011239 seconds, bootstrap likelihood -5800.265542, best rearrangement setting 10
+Bootstrap[487]: Time 0.011014 seconds, bootstrap likelihood -5755.905225, best rearrangement setting 13
+Bootstrap[488]: Time 0.008904 seconds, bootstrap likelihood -5712.124367, best rearrangement setting 6
+Bootstrap[489]: Time 0.012203 seconds, bootstrap likelihood -5812.637266, best rearrangement setting 5
+Bootstrap[490]: Time 0.010661 seconds, bootstrap likelihood -5800.241539, best rearrangement setting 13
+Bootstrap[491]: Time 0.011443 seconds, bootstrap likelihood -5772.395336, best rearrangement setting 6
+Bootstrap[492]: Time 0.011418 seconds, bootstrap likelihood -5793.039303, best rearrangement setting 14
+Bootstrap[493]: Time 0.012338 seconds, bootstrap likelihood -5797.040315, best rearrangement setting 7
+Bootstrap[494]: Time 0.010092 seconds, bootstrap likelihood -5748.058545, best rearrangement setting 15
+Bootstrap[495]: Time 0.011375 seconds, bootstrap likelihood -5802.227671, best rearrangement setting 13
+Bootstrap[496]: Time 0.010018 seconds, bootstrap likelihood -5805.647988, best rearrangement setting 14
+Bootstrap[497]: Time 0.013115 seconds, bootstrap likelihood -5747.383933, best rearrangement setting 12
+Bootstrap[498]: Time 0.015129 seconds, bootstrap likelihood -5766.503388, best rearrangement setting 6
+Bootstrap[499]: Time 0.012050 seconds, bootstrap likelihood -5771.614183, best rearrangement setting 9
+Bootstrap[500]: Time 0.012811 seconds, bootstrap likelihood -5729.547388, best rearrangement setting 15
+Bootstrap[501]: Time 0.015718 seconds, bootstrap likelihood -5765.539826, best rearrangement setting 13
+Bootstrap[502]: Time 0.011658 seconds, bootstrap likelihood -5761.774460, best rearrangement setting 5
+Bootstrap[503]: Time 0.015431 seconds, bootstrap likelihood -5756.670651, best rearrangement setting 11
+Bootstrap[504]: Time 0.013665 seconds, bootstrap likelihood -5792.165026, best rearrangement setting 10
+Bootstrap[505]: Time 0.013956 seconds, bootstrap likelihood -5741.318157, best rearrangement setting 6
+Bootstrap[506]: Time 0.012854 seconds, bootstrap likelihood -5718.450727, best rearrangement setting 5
+Bootstrap[507]: Time 0.010150 seconds, bootstrap likelihood -5812.078854, best rearrangement setting 9
+Bootstrap[508]: Time 0.010893 seconds, bootstrap likelihood -5717.420987, best rearrangement setting 15
+Bootstrap[509]: Time 0.013002 seconds, bootstrap likelihood -5825.843912, best rearrangement setting 14
+Bootstrap[510]: Time -9.296263 seconds, bootstrap likelihood -5778.252078, best rearrangement setting 5
+Bootstrap[511]: Time 0.012749 seconds, bootstrap likelihood -5780.072444, best rearrangement setting 11
+Bootstrap[512]: Time 0.009210 seconds, bootstrap likelihood -5723.811851, best rearrangement setting 14
+Bootstrap[513]: Time 0.010767 seconds, bootstrap likelihood -5744.401836, best rearrangement setting 12
+Bootstrap[514]: Time 0.014482 seconds, bootstrap likelihood -5759.985521, best rearrangement setting 9
+Bootstrap[515]: Time 0.017766 seconds, bootstrap likelihood -5831.622796, best rearrangement setting 6
+Bootstrap[516]: Time 0.011529 seconds, bootstrap likelihood -5760.242882, best rearrangement setting 6
+Bootstrap[517]: Time 0.012986 seconds, bootstrap likelihood -5772.429399, best rearrangement setting 6
+Bootstrap[518]: Time 0.012182 seconds, bootstrap likelihood -5786.687518, best rearrangement setting 9
+Bootstrap[519]: Time 0.012942 seconds, bootstrap likelihood -5774.209346, best rearrangement setting 13
+Bootstrap[520]: Time 0.014752 seconds, bootstrap likelihood -5739.530455, best rearrangement setting 9
+Bootstrap[521]: Time 0.009853 seconds, bootstrap likelihood -5762.848012, best rearrangement setting 10
+Bootstrap[522]: Time 0.011848 seconds, bootstrap likelihood -5801.222154, best rearrangement setting 7
+Bootstrap[523]: Time 0.011460 seconds, bootstrap likelihood -5709.362762, best rearrangement setting 6
+Bootstrap[524]: Time 0.012560 seconds, bootstrap likelihood -5858.498907, best rearrangement setting 11
+Bootstrap[525]: Time 0.009773 seconds, bootstrap likelihood -5751.385012, best rearrangement setting 8
+Bootstrap[526]: Time 0.009047 seconds, bootstrap likelihood -5752.689526, best rearrangement setting 14
+Bootstrap[527]: Time 0.009654 seconds, bootstrap likelihood -5794.961251, best rearrangement setting 12
+Bootstrap[528]: Time 0.008911 seconds, bootstrap likelihood -5779.208367, best rearrangement setting 11
+Bootstrap[529]: Time 0.011773 seconds, bootstrap likelihood -5813.778944, best rearrangement setting 7
+Bootstrap[530]: Time 0.009186 seconds, bootstrap likelihood -5729.455416, best rearrangement setting 7
+Bootstrap[531]: Time 0.011553 seconds, bootstrap likelihood -5824.999902, best rearrangement setting 12
+Bootstrap[532]: Time 0.018829 seconds, bootstrap likelihood -5759.272842, best rearrangement setting 10
+Bootstrap[533]: Time 0.013932 seconds, bootstrap likelihood -5675.314864, best rearrangement setting 12
+Bootstrap[534]: Time 0.011046 seconds, bootstrap likelihood -5744.492934, best rearrangement setting 15
+Bootstrap[535]: Time 0.015301 seconds, bootstrap likelihood -5794.987810, best rearrangement setting 6
+Bootstrap[536]: Time 0.018077 seconds, bootstrap likelihood -5753.621915, best rearrangement setting 8
+Bootstrap[537]: Time 0.013598 seconds, bootstrap likelihood -5796.031570, best rearrangement setting 8
+Bootstrap[538]: Time 0.013439 seconds, bootstrap likelihood -5783.393144, best rearrangement setting 12
+Bootstrap[539]: Time 0.009427 seconds, bootstrap likelihood -5789.291646, best rearrangement setting 9
+Bootstrap[540]: Time 0.011172 seconds, bootstrap likelihood -5820.565579, best rearrangement setting 7
+Bootstrap[541]: Time 0.010964 seconds, bootstrap likelihood -5674.267926, best rearrangement setting 7
+Bootstrap[542]: Time 0.009803 seconds, bootstrap likelihood -5802.475650, best rearrangement setting 9
+Bootstrap[543]: Time 0.013159 seconds, bootstrap likelihood -5813.023683, best rearrangement setting 8
+Bootstrap[544]: Time 0.010281 seconds, bootstrap likelihood -5797.530413, best rearrangement setting 14
+Bootstrap[545]: Time 0.012293 seconds, bootstrap likelihood -5790.977163, best rearrangement setting 10
+Bootstrap[546]: Time 0.013529 seconds, bootstrap likelihood -5773.603165, best rearrangement setting 13
+Bootstrap[547]: Time 0.014238 seconds, bootstrap likelihood -5767.457275, best rearrangement setting 8
+Bootstrap[548]: Time 0.013816 seconds, bootstrap likelihood -5729.084243, best rearrangement setting 9
+Bootstrap[549]: Time 0.014425 seconds, bootstrap likelihood -5813.913879, best rearrangement setting 12
+Bootstrap[550]: Time 0.011469 seconds, bootstrap likelihood -5814.910959, best rearrangement setting 5
+Bootstrap[551]: Time 0.011140 seconds, bootstrap likelihood -5667.100332, best rearrangement setting 10
+Bootstrap[552]: Time 0.013834 seconds, bootstrap likelihood -5782.016545, best rearrangement setting 15
+Bootstrap[553]: Time 0.009914 seconds, bootstrap likelihood -5842.869045, best rearrangement setting 13
+Bootstrap[554]: Time 0.011497 seconds, bootstrap likelihood -5798.245942, best rearrangement setting 9
+Bootstrap[555]: Time 0.010439 seconds, bootstrap likelihood -5747.344181, best rearrangement setting 9
+Bootstrap[556]: Time 0.076323 seconds, bootstrap likelihood -5743.051760, best rearrangement setting 8
+Bootstrap[557]: Time 0.010335 seconds, bootstrap likelihood -5781.652122, best rearrangement setting 12
+Bootstrap[558]: Time 0.010788 seconds, bootstrap likelihood -5777.562849, best rearrangement setting 10
+Bootstrap[559]: Time 0.011472 seconds, bootstrap likelihood -5773.882120, best rearrangement setting 13
+Bootstrap[560]: Time 0.012541 seconds, bootstrap likelihood -5728.562261, best rearrangement setting 10
+Bootstrap[561]: Time 0.011600 seconds, bootstrap likelihood -5833.516059, best rearrangement setting 7
+Bootstrap[562]: Time 0.015493 seconds, bootstrap likelihood -5735.040621, best rearrangement setting 10
+Bootstrap[563]: Time 0.010772 seconds, bootstrap likelihood -5750.858625, best rearrangement setting 12
+Bootstrap[564]: Time 0.015214 seconds, bootstrap likelihood -5795.792705, best rearrangement setting 13
+Bootstrap[565]: Time 0.011206 seconds, bootstrap likelihood -5739.382923, best rearrangement setting 12
+Bootstrap[566]: Time 0.011280 seconds, bootstrap likelihood -5781.604038, best rearrangement setting 12
+Bootstrap[567]: Time 0.014105 seconds, bootstrap likelihood -5736.117792, best rearrangement setting 9
+Bootstrap[568]: Time 0.009979 seconds, bootstrap likelihood -5845.375076, best rearrangement setting 10
+Bootstrap[569]: Time 0.009651 seconds, bootstrap likelihood -5734.397360, best rearrangement setting 7
+Bootstrap[570]: Time 0.012586 seconds, bootstrap likelihood -5706.235458, best rearrangement setting 5
+Bootstrap[571]: Time 0.009803 seconds, bootstrap likelihood -5761.784800, best rearrangement setting 13
+Bootstrap[572]: Time 0.011885 seconds, bootstrap likelihood -5776.114474, best rearrangement setting 12
+Bootstrap[573]: Time 0.017294 seconds, bootstrap likelihood -5784.825659, best rearrangement setting 12
+Bootstrap[574]: Time 0.011789 seconds, bootstrap likelihood -5793.982836, best rearrangement setting 5
+Bootstrap[575]: Time 0.014310 seconds, bootstrap likelihood -5773.501093, best rearrangement setting 14
+Bootstrap[576]: Time 0.012718 seconds, bootstrap likelihood -5854.367654, best rearrangement setting 11
+Bootstrap[577]: Time 0.012653 seconds, bootstrap likelihood -5772.737188, best rearrangement setting 6
+Bootstrap[578]: Time 0.010986 seconds, bootstrap likelihood -5685.521218, best rearrangement setting 7
+Bootstrap[579]: Time 0.009916 seconds, bootstrap likelihood -5797.898824, best rearrangement setting 15
+Bootstrap[580]: Time 0.009436 seconds, bootstrap likelihood -5810.168494, best rearrangement setting 10
+Bootstrap[581]: Time 0.009568 seconds, bootstrap likelihood -5790.744109, best rearrangement setting 10
+Bootstrap[582]: Time 0.014561 seconds, bootstrap likelihood -5741.257333, best rearrangement setting 11
+Bootstrap[583]: Time 0.012697 seconds, bootstrap likelihood -5771.220639, best rearrangement setting 11
+Bootstrap[584]: Time 0.012673 seconds, bootstrap likelihood -5872.381408, best rearrangement setting 14
+Bootstrap[585]: Time 0.013151 seconds, bootstrap likelihood -5790.164782, best rearrangement setting 14
+Bootstrap[586]: Time 0.014151 seconds, bootstrap likelihood -5785.983102, best rearrangement setting 10
+Bootstrap[587]: Time 0.009211 seconds, bootstrap likelihood -5825.962400, best rearrangement setting 14
+Bootstrap[588]: Time 0.012452 seconds, bootstrap likelihood -5723.125304, best rearrangement setting 11
+Bootstrap[589]: Time 0.030002 seconds, bootstrap likelihood -5709.773172, best rearrangement setting 5
+Bootstrap[590]: Time 0.023559 seconds, bootstrap likelihood -5779.352520, best rearrangement setting 9
+Bootstrap[591]: Time 0.027194 seconds, bootstrap likelihood -5772.110211, best rearrangement setting 6
+Bootstrap[592]: Time 0.020807 seconds, bootstrap likelihood -5729.296216, best rearrangement setting 7
+Bootstrap[593]: Time 0.028351 seconds, bootstrap likelihood -5777.341447, best rearrangement setting 5
+Bootstrap[594]: Time 0.013136 seconds, bootstrap likelihood -5723.587607, best rearrangement setting 10
+Bootstrap[595]: Time 0.014156 seconds, bootstrap likelihood -5817.586686, best rearrangement setting 5
+Bootstrap[596]: Time 0.011946 seconds, bootstrap likelihood -5745.386293, best rearrangement setting 12
+Bootstrap[597]: Time 0.011679 seconds, bootstrap likelihood -5769.481387, best rearrangement setting 15
+Bootstrap[598]: Time 0.012035 seconds, bootstrap likelihood -5759.687998, best rearrangement setting 10
+Bootstrap[599]: Time 0.010739 seconds, bootstrap likelihood -5807.277343, best rearrangement setting 13
+Bootstrap[600]: Time 0.010889 seconds, bootstrap likelihood -5759.418683, best rearrangement setting 6
+Bootstrap[601]: Time 0.015371 seconds, bootstrap likelihood -5786.754203, best rearrangement setting 6
+Bootstrap[602]: Time 0.010621 seconds, bootstrap likelihood -5806.041320, best rearrangement setting 12
+Bootstrap[603]: Time 0.009977 seconds, bootstrap likelihood -5732.012365, best rearrangement setting 12
+Bootstrap[604]: Time 0.016969 seconds, bootstrap likelihood -5764.031451, best rearrangement setting 7
+Bootstrap[605]: Time 0.015698 seconds, bootstrap likelihood -5747.989459, best rearrangement setting 9
+Bootstrap[606]: Time 0.011784 seconds, bootstrap likelihood -5729.374283, best rearrangement setting 9
+Bootstrap[607]: Time 0.014645 seconds, bootstrap likelihood -5741.273079, best rearrangement setting 5
+Bootstrap[608]: Time 0.010183 seconds, bootstrap likelihood -5727.177265, best rearrangement setting 11
+Bootstrap[609]: Time 0.012707 seconds, bootstrap likelihood -5802.966831, best rearrangement setting 5
+Bootstrap[610]: Time 0.009802 seconds, bootstrap likelihood -5818.914901, best rearrangement setting 12
+Bootstrap[611]: Time 0.014515 seconds, bootstrap likelihood -5756.403940, best rearrangement setting 15
+Bootstrap[612]: Time 0.011142 seconds, bootstrap likelihood -5746.552418, best rearrangement setting 5
+Bootstrap[613]: Time 0.012757 seconds, bootstrap likelihood -5749.524143, best rearrangement setting 9
+Bootstrap[614]: Time 0.010614 seconds, bootstrap likelihood -5775.161642, best rearrangement setting 7
+Bootstrap[615]: Time 0.015314 seconds, bootstrap likelihood -5672.823985, best rearrangement setting 14
+Bootstrap[616]: Time 0.011601 seconds, bootstrap likelihood -5757.854753, best rearrangement setting 11
+Bootstrap[617]: Time 0.012538 seconds, bootstrap likelihood -5780.081274, best rearrangement setting 15
+Bootstrap[618]: Time 0.009756 seconds, bootstrap likelihood -5796.509307, best rearrangement setting 8
+Bootstrap[619]: Time 0.010033 seconds, bootstrap likelihood -5808.668065, best rearrangement setting 11
+Bootstrap[620]: Time 0.009713 seconds, bootstrap likelihood -5762.372561, best rearrangement setting 5
+Bootstrap[621]: Time 0.009063 seconds, bootstrap likelihood -5752.319528, best rearrangement setting 7
+Bootstrap[622]: Time 0.009761 seconds, bootstrap likelihood -5820.220083, best rearrangement setting 15
+Bootstrap[623]: Time 0.009329 seconds, bootstrap likelihood -5803.514735, best rearrangement setting 9
+Bootstrap[624]: Time 0.010134 seconds, bootstrap likelihood -5785.086674, best rearrangement setting 9
+Bootstrap[625]: Time 0.010777 seconds, bootstrap likelihood -5757.178054, best rearrangement setting 5
+Bootstrap[626]: Time 0.009767 seconds, bootstrap likelihood -5742.303879, best rearrangement setting 10
+Bootstrap[627]: Time 0.008998 seconds, bootstrap likelihood -5781.278438, best rearrangement setting 15
+Bootstrap[628]: Time 0.010845 seconds, bootstrap likelihood -5761.461329, best rearrangement setting 13
+Bootstrap[629]: Time 0.009160 seconds, bootstrap likelihood -5770.512319, best rearrangement setting 13
+Bootstrap[630]: Time 0.010893 seconds, bootstrap likelihood -5747.418547, best rearrangement setting 7
+Bootstrap[631]: Time 0.014558 seconds, bootstrap likelihood -5737.423321, best rearrangement setting 5
+Bootstrap[632]: Time 0.013243 seconds, bootstrap likelihood -5750.667343, best rearrangement setting 15
+Bootstrap[633]: Time 0.012826 seconds, bootstrap likelihood -5788.854957, best rearrangement setting 5
+Bootstrap[634]: Time 0.013550 seconds, bootstrap likelihood -5789.987691, best rearrangement setting 14
+Bootstrap[635]: Time 0.009989 seconds, bootstrap likelihood -5794.555572, best rearrangement setting 10
+Bootstrap[636]: Time 0.012156 seconds, bootstrap likelihood -5849.657636, best rearrangement setting 10
+Bootstrap[637]: Time 0.012240 seconds, bootstrap likelihood -5807.129003, best rearrangement setting 11
+Bootstrap[638]: Time 0.010508 seconds, bootstrap likelihood -5724.013636, best rearrangement setting 13
+Bootstrap[639]: Time 0.010066 seconds, bootstrap likelihood -5775.834114, best rearrangement setting 9
+Bootstrap[640]: Time 0.010764 seconds, bootstrap likelihood -5726.196244, best rearrangement setting 14
+Bootstrap[641]: Time 0.009904 seconds, bootstrap likelihood -5827.426846, best rearrangement setting 12
+Bootstrap[642]: Time 0.011757 seconds, bootstrap likelihood -5771.499297, best rearrangement setting 15
+Bootstrap[643]: Time 0.009442 seconds, bootstrap likelihood -5773.831794, best rearrangement setting 14
+Bootstrap[644]: Time 0.017045 seconds, bootstrap likelihood -5760.745521, best rearrangement setting 7
+Bootstrap[645]: Time 0.013614 seconds, bootstrap likelihood -5754.407611, best rearrangement setting 6
+Bootstrap[646]: Time 0.011165 seconds, bootstrap likelihood -5766.073346, best rearrangement setting 13
+Bootstrap[647]: Time 0.013360 seconds, bootstrap likelihood -5779.092692, best rearrangement setting 6
+Bootstrap[648]: Time 0.010247 seconds, bootstrap likelihood -5842.630554, best rearrangement setting 13
+Bootstrap[649]: Time 0.011050 seconds, bootstrap likelihood -5814.408599, best rearrangement setting 7
+Bootstrap[650]: Time 0.014331 seconds, bootstrap likelihood -5834.496921, best rearrangement setting 12
+Bootstrap[651]: Time 0.010562 seconds, bootstrap likelihood -5731.735120, best rearrangement setting 12
+Bootstrap[652]: Time 0.013196 seconds, bootstrap likelihood -5802.772693, best rearrangement setting 15
+Bootstrap[653]: Time 0.013436 seconds, bootstrap likelihood -5735.185507, best rearrangement setting 15
+Bootstrap[654]: Time 0.010610 seconds, bootstrap likelihood -5708.077553, best rearrangement setting 6
+Bootstrap[655]: Time 0.009240 seconds, bootstrap likelihood -5748.138585, best rearrangement setting 5
+Bootstrap[656]: Time 0.009613 seconds, bootstrap likelihood -5800.552085, best rearrangement setting 6
+Bootstrap[657]: Time 0.008555 seconds, bootstrap likelihood -5813.385553, best rearrangement setting 14
+Bootstrap[658]: Time 0.012926 seconds, bootstrap likelihood -5739.552593, best rearrangement setting 13
+Bootstrap[659]: Time 0.009409 seconds, bootstrap likelihood -5742.276837, best rearrangement setting 7
+Bootstrap[660]: Time 0.009812 seconds, bootstrap likelihood -5736.575282, best rearrangement setting 12
+Bootstrap[661]: Time 0.011630 seconds, bootstrap likelihood -5758.553978, best rearrangement setting 10
+Bootstrap[662]: Time 0.013422 seconds, bootstrap likelihood -5737.110314, best rearrangement setting 14
+Bootstrap[663]: Time 0.012839 seconds, bootstrap likelihood -5793.219926, best rearrangement setting 12
+Bootstrap[664]: Time 0.010471 seconds, bootstrap likelihood -5705.210741, best rearrangement setting 12
+Bootstrap[665]: Time 0.011251 seconds, bootstrap likelihood -5759.442040, best rearrangement setting 9
+Bootstrap[666]: Time 0.010961 seconds, bootstrap likelihood -5775.700910, best rearrangement setting 12
+Bootstrap[667]: Time 0.013961 seconds, bootstrap likelihood -5734.827868, best rearrangement setting 11
+Bootstrap[668]: Time 0.010957 seconds, bootstrap likelihood -5776.090768, best rearrangement setting 7
+Bootstrap[669]: Time 0.014087 seconds, bootstrap likelihood -5809.120363, best rearrangement setting 12
+Bootstrap[670]: Time 0.012346 seconds, bootstrap likelihood -5809.848225, best rearrangement setting 5
+Bootstrap[671]: Time 0.013064 seconds, bootstrap likelihood -5798.566820, best rearrangement setting 5
+Bootstrap[672]: Time 0.014064 seconds, bootstrap likelihood -5788.508692, best rearrangement setting 10
+Bootstrap[673]: Time 0.013308 seconds, bootstrap likelihood -5776.420857, best rearrangement setting 11
+Bootstrap[674]: Time 0.011502 seconds, bootstrap likelihood -5797.140935, best rearrangement setting 11
+Bootstrap[675]: Time 0.012024 seconds, bootstrap likelihood -5838.030107, best rearrangement setting 12
+Bootstrap[676]: Time 0.009077 seconds, bootstrap likelihood -5796.976877, best rearrangement setting 6
+Bootstrap[677]: Time 0.012049 seconds, bootstrap likelihood -5755.048811, best rearrangement setting 11
+Bootstrap[678]: Time 0.010073 seconds, bootstrap likelihood -5694.559881, best rearrangement setting 15
+Bootstrap[679]: Time 0.013966 seconds, bootstrap likelihood -5850.480738, best rearrangement setting 9
+Bootstrap[680]: Time 0.009157 seconds, bootstrap likelihood -5763.983444, best rearrangement setting 10
+Bootstrap[681]: Time 0.012084 seconds, bootstrap likelihood -5737.654287, best rearrangement setting 5
+Bootstrap[682]: Time 0.009423 seconds, bootstrap likelihood -5785.346017, best rearrangement setting 5
+Bootstrap[683]: Time 0.009257 seconds, bootstrap likelihood -5709.985467, best rearrangement setting 10
+Bootstrap[684]: Time 0.009960 seconds, bootstrap likelihood -5729.613519, best rearrangement setting 10
+Bootstrap[685]: Time 0.009960 seconds, bootstrap likelihood -5809.870413, best rearrangement setting 6
+Bootstrap[686]: Time 0.009851 seconds, bootstrap likelihood -5746.070571, best rearrangement setting 5
+Bootstrap[687]: Time 0.009453 seconds, bootstrap likelihood -5768.246413, best rearrangement setting 12
+Bootstrap[688]: Time 0.010194 seconds, bootstrap likelihood -5758.940178, best rearrangement setting 13
+Bootstrap[689]: Time 0.009088 seconds, bootstrap likelihood -5799.996364, best rearrangement setting 14
+Bootstrap[690]: Time 0.010212 seconds, bootstrap likelihood -5793.943859, best rearrangement setting 7
+Bootstrap[691]: Time 0.017297 seconds, bootstrap likelihood -5811.296723, best rearrangement setting 6
+Bootstrap[692]: Time 0.011678 seconds, bootstrap likelihood -5735.388460, best rearrangement setting 7
+Bootstrap[693]: Time 0.012731 seconds, bootstrap likelihood -5707.736832, best rearrangement setting 9
+Bootstrap[694]: Time 0.013808 seconds, bootstrap likelihood -5782.807583, best rearrangement setting 15
+Bootstrap[695]: Time 0.010671 seconds, bootstrap likelihood -5750.213595, best rearrangement setting 10
+Bootstrap[696]: Time 0.012319 seconds, bootstrap likelihood -5763.788870, best rearrangement setting 11
+Bootstrap[697]: Time 0.009744 seconds, bootstrap likelihood -5754.643271, best rearrangement setting 9
+Bootstrap[698]: Time 0.010171 seconds, bootstrap likelihood -5776.862714, best rearrangement setting 5
+Bootstrap[699]: Time 0.009238 seconds, bootstrap likelihood -5762.152529, best rearrangement setting 10
+Bootstrap[700]: Time 0.012475 seconds, bootstrap likelihood -5801.008760, best rearrangement setting 8
+Bootstrap[701]: Time 0.009723 seconds, bootstrap likelihood -5758.665067, best rearrangement setting 5
+Bootstrap[702]: Time 0.012784 seconds, bootstrap likelihood -5804.102277, best rearrangement setting 6
+Bootstrap[703]: Time 0.012111 seconds, bootstrap likelihood -5751.366477, best rearrangement setting 10
+Bootstrap[704]: Time 0.012427 seconds, bootstrap likelihood -5871.678851, best rearrangement setting 6
+Bootstrap[705]: Time 0.008930 seconds, bootstrap likelihood -5682.466026, best rearrangement setting 8
+Bootstrap[706]: Time 0.016814 seconds, bootstrap likelihood -5808.780172, best rearrangement setting 15
+Bootstrap[707]: Time 0.009230 seconds, bootstrap likelihood -5820.794796, best rearrangement setting 5
+Bootstrap[708]: Time 0.013528 seconds, bootstrap likelihood -5735.931500, best rearrangement setting 11
+Bootstrap[709]: Time 0.010060 seconds, bootstrap likelihood -5810.539658, best rearrangement setting 10
+Bootstrap[710]: Time 0.013444 seconds, bootstrap likelihood -5745.754221, best rearrangement setting 9
+Bootstrap[711]: Time 0.009715 seconds, bootstrap likelihood -5729.682663, best rearrangement setting 11
+Bootstrap[712]: Time 0.013902 seconds, bootstrap likelihood -5789.705696, best rearrangement setting 5
+Bootstrap[713]: Time 0.009628 seconds, bootstrap likelihood -5783.477854, best rearrangement setting 13
+Bootstrap[714]: Time 0.014523 seconds, bootstrap likelihood -5749.831645, best rearrangement setting 12
+Bootstrap[715]: Time 0.009160 seconds, bootstrap likelihood -5798.573377, best rearrangement setting 5
+Bootstrap[716]: Time 0.010617 seconds, bootstrap likelihood -5801.784614, best rearrangement setting 11
+Bootstrap[717]: Time 0.008952 seconds, bootstrap likelihood -5831.350530, best rearrangement setting 12
+Bootstrap[718]: Time 0.010003 seconds, bootstrap likelihood -5901.839598, best rearrangement setting 8
+Bootstrap[719]: Time 0.010206 seconds, bootstrap likelihood -5779.392529, best rearrangement setting 13
+Bootstrap[720]: Time 0.013581 seconds, bootstrap likelihood -5699.143040, best rearrangement setting 5
+Bootstrap[721]: Time 0.011285 seconds, bootstrap likelihood -5801.226750, best rearrangement setting 13
+Bootstrap[722]: Time 0.015366 seconds, bootstrap likelihood -5857.260971, best rearrangement setting 12
+Bootstrap[723]: Time 0.009468 seconds, bootstrap likelihood -5832.555639, best rearrangement setting 11
+Bootstrap[724]: Time 0.012821 seconds, bootstrap likelihood -5790.994090, best rearrangement setting 14
+Bootstrap[725]: Time 0.013616 seconds, bootstrap likelihood -5740.102474, best rearrangement setting 5
+Bootstrap[726]: Time 0.013973 seconds, bootstrap likelihood -5731.849342, best rearrangement setting 15
+Bootstrap[727]: Time 0.011933 seconds, bootstrap likelihood -5693.666220, best rearrangement setting 6
+Bootstrap[728]: Time 0.010380 seconds, bootstrap likelihood -5773.564558, best rearrangement setting 6
+Bootstrap[729]: Time 0.009735 seconds, bootstrap likelihood -5779.935959, best rearrangement setting 10
+Bootstrap[730]: Time 0.013216 seconds, bootstrap likelihood -5727.118088, best rearrangement setting 12
+Bootstrap[731]: Time 0.013021 seconds, bootstrap likelihood -5761.948947, best rearrangement setting 11
+Bootstrap[732]: Time 0.010358 seconds, bootstrap likelihood -5695.648819, best rearrangement setting 6
+Bootstrap[733]: Time 0.009023 seconds, bootstrap likelihood -5807.770711, best rearrangement setting 6
+Bootstrap[734]: Time 0.009443 seconds, bootstrap likelihood -5854.829451, best rearrangement setting 11
+Bootstrap[735]: Time 0.009142 seconds, bootstrap likelihood -5838.580609, best rearrangement setting 14
+Bootstrap[736]: Time 0.010191 seconds, bootstrap likelihood -5802.168520, best rearrangement setting 11
+Bootstrap[737]: Time 0.010582 seconds, bootstrap likelihood -5754.845609, best rearrangement setting 10
+Bootstrap[738]: Time 0.013036 seconds, bootstrap likelihood -5730.779382, best rearrangement setting 7
+Bootstrap[739]: Time 0.012907 seconds, bootstrap likelihood -5771.293421, best rearrangement setting 5
+Bootstrap[740]: Time 0.010963 seconds, bootstrap likelihood -5841.911398, best rearrangement setting 9
+Bootstrap[741]: Time 0.011162 seconds, bootstrap likelihood -5838.904776, best rearrangement setting 5
+Bootstrap[742]: Time 0.013250 seconds, bootstrap likelihood -5747.350770, best rearrangement setting 9
+Bootstrap[743]: Time 0.011380 seconds, bootstrap likelihood -5737.775632, best rearrangement setting 13
+Bootstrap[744]: Time 0.011476 seconds, bootstrap likelihood -5753.998803, best rearrangement setting 7
+Bootstrap[745]: Time 0.009002 seconds, bootstrap likelihood -5800.091180, best rearrangement setting 12
+Bootstrap[746]: Time 0.013007 seconds, bootstrap likelihood -5796.962915, best rearrangement setting 14
+Bootstrap[747]: Time 0.011232 seconds, bootstrap likelihood -5778.268283, best rearrangement setting 13
+Bootstrap[748]: Time 0.009163 seconds, bootstrap likelihood -5725.155831, best rearrangement setting 5
+Bootstrap[749]: Time 0.009722 seconds, bootstrap likelihood -5755.610260, best rearrangement setting 10
+Bootstrap[750]: Time 0.012690 seconds, bootstrap likelihood -5729.650416, best rearrangement setting 10
+Bootstrap[751]: Time 0.010081 seconds, bootstrap likelihood -5740.168196, best rearrangement setting 7
+Bootstrap[752]: Time 0.013444 seconds, bootstrap likelihood -5761.244431, best rearrangement setting 13
+Bootstrap[753]: Time 0.012546 seconds, bootstrap likelihood -5740.088393, best rearrangement setting 8
+Bootstrap[754]: Time 0.009241 seconds, bootstrap likelihood -5758.787334, best rearrangement setting 12
+Bootstrap[755]: Time 0.009638 seconds, bootstrap likelihood -5749.959983, best rearrangement setting 5
+Bootstrap[756]: Time 0.018135 seconds, bootstrap likelihood -5806.746121, best rearrangement setting 5
+Bootstrap[757]: Time 0.015093 seconds, bootstrap likelihood -5803.245329, best rearrangement setting 14
+Bootstrap[758]: Time 0.009838 seconds, bootstrap likelihood -5730.841148, best rearrangement setting 6
+Bootstrap[759]: Time 0.010691 seconds, bootstrap likelihood -5760.613363, best rearrangement setting 11
+Bootstrap[760]: Time 0.012671 seconds, bootstrap likelihood -5806.954293, best rearrangement setting 7
+Bootstrap[761]: Time 0.011235 seconds, bootstrap likelihood -5729.203757, best rearrangement setting 6
+Bootstrap[762]: Time 0.015540 seconds, bootstrap likelihood -5830.628420, best rearrangement setting 6
+Bootstrap[763]: Time 0.014400 seconds, bootstrap likelihood -5725.389717, best rearrangement setting 12
+Bootstrap[764]: Time 0.011401 seconds, bootstrap likelihood -5818.553538, best rearrangement setting 10
+Bootstrap[765]: Time 0.010980 seconds, bootstrap likelihood -5781.194323, best rearrangement setting 9
+Bootstrap[766]: Time 0.009388 seconds, bootstrap likelihood -5859.565051, best rearrangement setting 15
+Bootstrap[767]: Time 0.009633 seconds, bootstrap likelihood -5851.691030, best rearrangement setting 14
+Bootstrap[768]: Time 0.011348 seconds, bootstrap likelihood -5737.040961, best rearrangement setting 15
+Bootstrap[769]: Time 0.010535 seconds, bootstrap likelihood -5764.165114, best rearrangement setting 15
+Bootstrap[770]: Time 0.012145 seconds, bootstrap likelihood -5771.986085, best rearrangement setting 9
+Bootstrap[771]: Time 0.016748 seconds, bootstrap likelihood -5794.823211, best rearrangement setting 10
+Bootstrap[772]: Time 0.013885 seconds, bootstrap likelihood -5818.448284, best rearrangement setting 14
+Bootstrap[773]: Time 0.012970 seconds, bootstrap likelihood -5741.434639, best rearrangement setting 6
+Bootstrap[774]: Time 0.009084 seconds, bootstrap likelihood -5773.488628, best rearrangement setting 6
+Bootstrap[775]: Time 0.014697 seconds, bootstrap likelihood -5762.860496, best rearrangement setting 5
+Bootstrap[776]: Time 0.015488 seconds, bootstrap likelihood -5856.509692, best rearrangement setting 14
+Bootstrap[777]: Time 0.012628 seconds, bootstrap likelihood -5795.867679, best rearrangement setting 9
+Bootstrap[778]: Time 0.012240 seconds, bootstrap likelihood -5788.485077, best rearrangement setting 9
+Bootstrap[779]: Time 0.009612 seconds, bootstrap likelihood -5749.571111, best rearrangement setting 15
+Bootstrap[780]: Time 0.011288 seconds, bootstrap likelihood -5722.745340, best rearrangement setting 8
+Bootstrap[781]: Time 0.009116 seconds, bootstrap likelihood -5759.923088, best rearrangement setting 13
+Bootstrap[782]: Time 0.008880 seconds, bootstrap likelihood -5779.460490, best rearrangement setting 5
+Bootstrap[783]: Time 0.008813 seconds, bootstrap likelihood -5777.917788, best rearrangement setting 11
+Bootstrap[784]: Time 0.010095 seconds, bootstrap likelihood -5757.542448, best rearrangement setting 10
+Bootstrap[785]: Time 0.009246 seconds, bootstrap likelihood -5714.733281, best rearrangement setting 7
+Bootstrap[786]: Time 0.009718 seconds, bootstrap likelihood -5747.851308, best rearrangement setting 11
+Bootstrap[787]: Time 0.009173 seconds, bootstrap likelihood -5750.299234, best rearrangement setting 10
+Bootstrap[788]: Time 0.008834 seconds, bootstrap likelihood -5772.211401, best rearrangement setting 13
+Bootstrap[789]: Time 0.015362 seconds, bootstrap likelihood -5787.602146, best rearrangement setting 9
+Bootstrap[790]: Time 0.009124 seconds, bootstrap likelihood -5746.784311, best rearrangement setting 11
+Bootstrap[791]: Time 0.010141 seconds, bootstrap likelihood -5795.826460, best rearrangement setting 11
+Bootstrap[792]: Time 0.012591 seconds, bootstrap likelihood -5746.726594, best rearrangement setting 15
+Bootstrap[793]: Time 0.009082 seconds, bootstrap likelihood -5756.513827, best rearrangement setting 12
+Bootstrap[794]: Time 0.013072 seconds, bootstrap likelihood -5757.655503, best rearrangement setting 14
+Bootstrap[795]: Time 0.009369 seconds, bootstrap likelihood -5813.709889, best rearrangement setting 6
+Bootstrap[796]: Time 0.009876 seconds, bootstrap likelihood -5858.085877, best rearrangement setting 8
+Bootstrap[797]: Time 0.009241 seconds, bootstrap likelihood -5725.117835, best rearrangement setting 9
+Bootstrap[798]: Time 0.012314 seconds, bootstrap likelihood -5786.745261, best rearrangement setting 10
+Bootstrap[799]: Time 0.010656 seconds, bootstrap likelihood -5826.540808, best rearrangement setting 15
+Bootstrap[800]: Time 0.013653 seconds, bootstrap likelihood -5751.644835, best rearrangement setting 12
+Bootstrap[801]: Time 0.014988 seconds, bootstrap likelihood -5750.538864, best rearrangement setting 8
+Bootstrap[802]: Time 0.012347 seconds, bootstrap likelihood -5717.229190, best rearrangement setting 8
+Bootstrap[803]: Time 0.011281 seconds, bootstrap likelihood -5781.680914, best rearrangement setting 13
+Bootstrap[804]: Time 0.012136 seconds, bootstrap likelihood -5758.386966, best rearrangement setting 10
+Bootstrap[805]: Time 0.010570 seconds, bootstrap likelihood -5794.336216, best rearrangement setting 15
+Bootstrap[806]: Time 0.009234 seconds, bootstrap likelihood -5703.323822, best rearrangement setting 11
+Bootstrap[807]: Time 0.014807 seconds, bootstrap likelihood -5686.971140, best rearrangement setting 12
+Bootstrap[808]: Time 0.014172 seconds, bootstrap likelihood -5757.607468, best rearrangement setting 9
+Bootstrap[809]: Time 0.011129 seconds, bootstrap likelihood -5768.387138, best rearrangement setting 10
+Bootstrap[810]: Time 0.009560 seconds, bootstrap likelihood -5815.515675, best rearrangement setting 6
+Bootstrap[811]: Time 0.013602 seconds, bootstrap likelihood -5757.557628, best rearrangement setting 6
+Bootstrap[812]: Time 0.011182 seconds, bootstrap likelihood -5736.550752, best rearrangement setting 6
+Bootstrap[813]: Time 0.008762 seconds, bootstrap likelihood -5760.151968, best rearrangement setting 9
+Bootstrap[814]: Time 0.010302 seconds, bootstrap likelihood -5829.752656, best rearrangement setting 5
+Bootstrap[815]: Time 0.008968 seconds, bootstrap likelihood -5744.984000, best rearrangement setting 14
+Bootstrap[816]: Time 0.011092 seconds, bootstrap likelihood -5732.386738, best rearrangement setting 12
+Bootstrap[817]: Time 0.009977 seconds, bootstrap likelihood -5751.522939, best rearrangement setting 7
+Bootstrap[818]: Time 0.009117 seconds, bootstrap likelihood -5773.546379, best rearrangement setting 13
+Bootstrap[819]: Time 0.013897 seconds, bootstrap likelihood -5749.280696, best rearrangement setting 10
+Bootstrap[820]: Time 0.010908 seconds, bootstrap likelihood -5770.413618, best rearrangement setting 8
+Bootstrap[821]: Time 0.011058 seconds, bootstrap likelihood -5714.687875, best rearrangement setting 8
+Bootstrap[822]: Time 0.010020 seconds, bootstrap likelihood -5799.824519, best rearrangement setting 6
+Bootstrap[823]: Time 0.011480 seconds, bootstrap likelihood -5743.199594, best rearrangement setting 8
+Bootstrap[824]: Time 0.010276 seconds, bootstrap likelihood -5744.100037, best rearrangement setting 13
+Bootstrap[825]: Time 0.009717 seconds, bootstrap likelihood -5756.035801, best rearrangement setting 15
+Bootstrap[826]: Time 0.009458 seconds, bootstrap likelihood -5764.309083, best rearrangement setting 14
+Bootstrap[827]: Time 0.014640 seconds, bootstrap likelihood -5717.175860, best rearrangement setting 5
+Bootstrap[828]: Time 0.012576 seconds, bootstrap likelihood -5856.913726, best rearrangement setting 14
+Bootstrap[829]: Time 0.016230 seconds, bootstrap likelihood -5775.008032, best rearrangement setting 15
+Bootstrap[830]: Time 0.011218 seconds, bootstrap likelihood -5747.272588, best rearrangement setting 8
+Bootstrap[831]: Time 0.011159 seconds, bootstrap likelihood -5802.528523, best rearrangement setting 13
+Bootstrap[832]: Time 0.013286 seconds, bootstrap likelihood -5781.946660, best rearrangement setting 12
+Bootstrap[833]: Time 0.011185 seconds, bootstrap likelihood -5691.555954, best rearrangement setting 10
+Bootstrap[834]: Time 0.010264 seconds, bootstrap likelihood -5757.730270, best rearrangement setting 11
+Bootstrap[835]: Time 0.013706 seconds, bootstrap likelihood -5790.848587, best rearrangement setting 10
+Bootstrap[836]: Time 0.008942 seconds, bootstrap likelihood -5738.454231, best rearrangement setting 8
+Bootstrap[837]: Time 0.013737 seconds, bootstrap likelihood -5752.132425, best rearrangement setting 11
+Bootstrap[838]: Time 0.012081 seconds, bootstrap likelihood -5772.428640, best rearrangement setting 10
+Bootstrap[839]: Time 0.012950 seconds, bootstrap likelihood -5802.341504, best rearrangement setting 13
+Bootstrap[840]: Time 0.014408 seconds, bootstrap likelihood -5828.033612, best rearrangement setting 8
+Bootstrap[841]: Time 0.012865 seconds, bootstrap likelihood -5769.960635, best rearrangement setting 9
+Bootstrap[842]: Time 0.009037 seconds, bootstrap likelihood -5723.481839, best rearrangement setting 12
+Bootstrap[843]: Time 0.010995 seconds, bootstrap likelihood -5817.155047, best rearrangement setting 12
+Bootstrap[844]: Time 0.012786 seconds, bootstrap likelihood -5754.053167, best rearrangement setting 7
+Bootstrap[845]: Time 0.013403 seconds, bootstrap likelihood -5785.265608, best rearrangement setting 13
+Bootstrap[846]: Time 0.012354 seconds, bootstrap likelihood -5742.665736, best rearrangement setting 10
+Bootstrap[847]: Time 0.013638 seconds, bootstrap likelihood -5740.162038, best rearrangement setting 13
+Bootstrap[848]: Time 0.014360 seconds, bootstrap likelihood -5812.967041, best rearrangement setting 8
+Bootstrap[849]: Time 0.011916 seconds, bootstrap likelihood -5736.098636, best rearrangement setting 7
+Bootstrap[850]: Time 0.011402 seconds, bootstrap likelihood -5740.777073, best rearrangement setting 6
+Bootstrap[851]: Time 0.011267 seconds, bootstrap likelihood -5818.316382, best rearrangement setting 7
+Bootstrap[852]: Time 0.012811 seconds, bootstrap likelihood -5770.421320, best rearrangement setting 5
+Bootstrap[853]: Time 0.010216 seconds, bootstrap likelihood -5751.832970, best rearrangement setting 8
+Bootstrap[854]: Time 0.016398 seconds, bootstrap likelihood -5821.813364, best rearrangement setting 9
+Bootstrap[855]: Time 0.009507 seconds, bootstrap likelihood -5757.081534, best rearrangement setting 10
+Bootstrap[856]: Time 0.011690 seconds, bootstrap likelihood -5763.115403, best rearrangement setting 9
+Bootstrap[857]: Time 0.012220 seconds, bootstrap likelihood -5785.257693, best rearrangement setting 9
+Bootstrap[858]: Time 0.009619 seconds, bootstrap likelihood -5775.415524, best rearrangement setting 8
+Bootstrap[859]: Time 0.010265 seconds, bootstrap likelihood -5752.870967, best rearrangement setting 14
+Bootstrap[860]: Time 0.008681 seconds, bootstrap likelihood -5690.781824, best rearrangement setting 13
+Bootstrap[861]: Time 0.011976 seconds, bootstrap likelihood -5744.168886, best rearrangement setting 11
+Bootstrap[862]: Time 0.012857 seconds, bootstrap likelihood -5709.109367, best rearrangement setting 8
+Bootstrap[863]: Time 0.011664 seconds, bootstrap likelihood -5707.616277, best rearrangement setting 14
+Bootstrap[864]: Time 0.010754 seconds, bootstrap likelihood -5815.314769, best rearrangement setting 15
+Bootstrap[865]: Time 0.011825 seconds, bootstrap likelihood -5762.894366, best rearrangement setting 9
+Bootstrap[866]: Time 0.013370 seconds, bootstrap likelihood -5733.921412, best rearrangement setting 12
+Bootstrap[867]: Time 0.015060 seconds, bootstrap likelihood -5790.134354, best rearrangement setting 8
+Bootstrap[868]: Time 0.012457 seconds, bootstrap likelihood -5743.094443, best rearrangement setting 9
+Bootstrap[869]: Time 0.014253 seconds, bootstrap likelihood -5769.105795, best rearrangement setting 7
+Bootstrap[870]: Time 0.009999 seconds, bootstrap likelihood -5749.852364, best rearrangement setting 11
+Bootstrap[871]: Time 0.009309 seconds, bootstrap likelihood -5739.122863, best rearrangement setting 13
+Bootstrap[872]: Time 0.009655 seconds, bootstrap likelihood -5747.300511, best rearrangement setting 11
+Bootstrap[873]: Time 0.010052 seconds, bootstrap likelihood -5741.686300, best rearrangement setting 14
+Bootstrap[874]: Time 0.013230 seconds, bootstrap likelihood -5727.918844, best rearrangement setting 8
+Bootstrap[875]: Time 0.011620 seconds, bootstrap likelihood -5734.154540, best rearrangement setting 8
+Bootstrap[876]: Time 0.010526 seconds, bootstrap likelihood -5787.430264, best rearrangement setting 5
+Bootstrap[877]: Time 0.008986 seconds, bootstrap likelihood -5730.178236, best rearrangement setting 5
+Bootstrap[878]: Time 0.011150 seconds, bootstrap likelihood -5726.382648, best rearrangement setting 7
+Bootstrap[879]: Time 0.013269 seconds, bootstrap likelihood -5826.086040, best rearrangement setting 9
+Bootstrap[880]: Time 0.013809 seconds, bootstrap likelihood -5764.041495, best rearrangement setting 12
+Bootstrap[881]: Time 0.012239 seconds, bootstrap likelihood -5802.399817, best rearrangement setting 6
+Bootstrap[882]: Time 0.011736 seconds, bootstrap likelihood -5741.474925, best rearrangement setting 11
+Bootstrap[883]: Time 8.819597 seconds, bootstrap likelihood -5853.434774, best rearrangement setting 9
+Bootstrap[884]: Time 0.016544 seconds, bootstrap likelihood -5745.687856, best rearrangement setting 15
+Bootstrap[885]: Time 0.012965 seconds, bootstrap likelihood -5791.293359, best rearrangement setting 6
+Bootstrap[886]: Time 0.010310 seconds, bootstrap likelihood -5720.116839, best rearrangement setting 6
+Bootstrap[887]: Time 0.016223 seconds, bootstrap likelihood -5775.641141, best rearrangement setting 10
+Bootstrap[888]: Time 0.010966 seconds, bootstrap likelihood -5787.529017, best rearrangement setting 5
+Bootstrap[889]: Time 0.012887 seconds, bootstrap likelihood -5690.228294, best rearrangement setting 13
+Bootstrap[890]: Time 0.012958 seconds, bootstrap likelihood -5794.641113, best rearrangement setting 14
+Bootstrap[891]: Time 0.010755 seconds, bootstrap likelihood -5760.087712, best rearrangement setting 11
+Bootstrap[892]: Time 0.013144 seconds, bootstrap likelihood -5718.711758, best rearrangement setting 15
+Bootstrap[893]: Time 0.014496 seconds, bootstrap likelihood -5769.747981, best rearrangement setting 7
+Bootstrap[894]: Time 0.014205 seconds, bootstrap likelihood -5693.328877, best rearrangement setting 6
+Bootstrap[895]: Time 0.012318 seconds, bootstrap likelihood -5750.752110, best rearrangement setting 7
+Bootstrap[896]: Time -9.296955 seconds, bootstrap likelihood -5750.910556, best rearrangement setting 14
+Bootstrap[897]: Time 0.016042 seconds, bootstrap likelihood -5774.929522, best rearrangement setting 15
+Bootstrap[898]: Time 0.010984 seconds, bootstrap likelihood -5822.251575, best rearrangement setting 13
+Bootstrap[899]: Time 0.010515 seconds, bootstrap likelihood -5810.112515, best rearrangement setting 5
+Bootstrap[900]: Time 0.011292 seconds, bootstrap likelihood -5731.607601, best rearrangement setting 7
+Bootstrap[901]: Time 0.010925 seconds, bootstrap likelihood -5777.388832, best rearrangement setting 7
+Bootstrap[902]: Time 0.013805 seconds, bootstrap likelihood -5740.255719, best rearrangement setting 6
+Bootstrap[903]: Time 0.010463 seconds, bootstrap likelihood -5705.335174, best rearrangement setting 14
+Bootstrap[904]: Time 0.013242 seconds, bootstrap likelihood -5757.480224, best rearrangement setting 10
+Bootstrap[905]: Time 0.013055 seconds, bootstrap likelihood -5734.230520, best rearrangement setting 12
+Bootstrap[906]: Time 0.011084 seconds, bootstrap likelihood -5683.099240, best rearrangement setting 8
+Bootstrap[907]: Time 0.009258 seconds, bootstrap likelihood -5762.769324, best rearrangement setting 10
+Bootstrap[908]: Time 0.010772 seconds, bootstrap likelihood -5755.093579, best rearrangement setting 5
+Bootstrap[909]: Time 0.011088 seconds, bootstrap likelihood -5809.329960, best rearrangement setting 10
+Bootstrap[910]: Time 0.012309 seconds, bootstrap likelihood -5803.013969, best rearrangement setting 14
+Bootstrap[911]: Time 0.009416 seconds, bootstrap likelihood -5750.753751, best rearrangement setting 12
+Bootstrap[912]: Time 0.010081 seconds, bootstrap likelihood -5684.442938, best rearrangement setting 7
+Bootstrap[913]: Time 0.008827 seconds, bootstrap likelihood -5702.950367, best rearrangement setting 15
+Bootstrap[914]: Time 0.011044 seconds, bootstrap likelihood -5795.319433, best rearrangement setting 12
+Bootstrap[915]: Time 0.013254 seconds, bootstrap likelihood -5733.263840, best rearrangement setting 8
+Bootstrap[916]: Time 0.011544 seconds, bootstrap likelihood -5757.206033, best rearrangement setting 5
+Bootstrap[917]: Time 0.011559 seconds, bootstrap likelihood -5754.882272, best rearrangement setting 10
+Bootstrap[918]: Time 0.014527 seconds, bootstrap likelihood -5750.133414, best rearrangement setting 9
+Bootstrap[919]: Time 0.012369 seconds, bootstrap likelihood -5752.053220, best rearrangement setting 7
+Bootstrap[920]: Time 0.012499 seconds, bootstrap likelihood -5724.686060, best rearrangement setting 15
+Bootstrap[921]: Time 0.010625 seconds, bootstrap likelihood -5814.886610, best rearrangement setting 13
+Bootstrap[922]: Time 0.009834 seconds, bootstrap likelihood -5840.460904, best rearrangement setting 6
+Bootstrap[923]: Time 0.011353 seconds, bootstrap likelihood -5761.817478, best rearrangement setting 5
+Bootstrap[924]: Time 0.012880 seconds, bootstrap likelihood -5777.100798, best rearrangement setting 12
+Bootstrap[925]: Time 0.012975 seconds, bootstrap likelihood -5769.883036, best rearrangement setting 10
+Bootstrap[926]: Time 0.011186 seconds, bootstrap likelihood -5851.524455, best rearrangement setting 8
+Bootstrap[927]: Time 0.011477 seconds, bootstrap likelihood -5765.138977, best rearrangement setting 7
+Bootstrap[928]: Time 0.013897 seconds, bootstrap likelihood -5810.891332, best rearrangement setting 7
+Bootstrap[929]: Time 0.013301 seconds, bootstrap likelihood -5751.738984, best rearrangement setting 7
+Bootstrap[930]: Time 0.010886 seconds, bootstrap likelihood -5745.939415, best rearrangement setting 14
+Bootstrap[931]: Time 0.016955 seconds, bootstrap likelihood -5719.353125, best rearrangement setting 8
+Bootstrap[932]: Time 0.015738 seconds, bootstrap likelihood -5776.107135, best rearrangement setting 12
+Bootstrap[933]: Time 0.016645 seconds, bootstrap likelihood -5812.841984, best rearrangement setting 14
+Bootstrap[934]: Time 0.013629 seconds, bootstrap likelihood -5725.823661, best rearrangement setting 8
+Bootstrap[935]: Time 0.013467 seconds, bootstrap likelihood -5806.742719, best rearrangement setting 13
+Bootstrap[936]: Time 0.009557 seconds, bootstrap likelihood -5841.256421, best rearrangement setting 10
+Bootstrap[937]: Time 0.012558 seconds, bootstrap likelihood -5764.624080, best rearrangement setting 11
+Bootstrap[938]: Time 0.010957 seconds, bootstrap likelihood -5751.781030, best rearrangement setting 11
+Bootstrap[939]: Time 0.012757 seconds, bootstrap likelihood -5770.205491, best rearrangement setting 6
+Bootstrap[940]: Time 0.010564 seconds, bootstrap likelihood -5709.097730, best rearrangement setting 7
+Bootstrap[941]: Time 0.011868 seconds, bootstrap likelihood -5740.409975, best rearrangement setting 11
+Bootstrap[942]: Time 0.015490 seconds, bootstrap likelihood -5775.652381, best rearrangement setting 14
+Bootstrap[943]: Time 0.012220 seconds, bootstrap likelihood -5735.224114, best rearrangement setting 12
+Bootstrap[944]: Time 0.013550 seconds, bootstrap likelihood -5819.976448, best rearrangement setting 15
+Bootstrap[945]: Time 0.010992 seconds, bootstrap likelihood -5738.469919, best rearrangement setting 13
+Bootstrap[946]: Time 0.014562 seconds, bootstrap likelihood -5754.969415, best rearrangement setting 5
+Bootstrap[947]: Time 0.012256 seconds, bootstrap likelihood -5761.178757, best rearrangement setting 11
+Bootstrap[948]: Time 0.010449 seconds, bootstrap likelihood -5778.132075, best rearrangement setting 15
+Bootstrap[949]: Time 0.012133 seconds, bootstrap likelihood -5741.443110, best rearrangement setting 9
+Bootstrap[950]: Time 0.014791 seconds, bootstrap likelihood -5774.687490, best rearrangement setting 10
+Bootstrap[951]: Time 0.011902 seconds, bootstrap likelihood -5691.649267, best rearrangement setting 6
+Bootstrap[952]: Time 0.013542 seconds, bootstrap likelihood -5759.600035, best rearrangement setting 14
+Bootstrap[953]: Time 0.012915 seconds, bootstrap likelihood -5800.901937, best rearrangement setting 8
+Bootstrap[954]: Time 0.010879 seconds, bootstrap likelihood -5747.348400, best rearrangement setting 11
+Bootstrap[955]: Time 0.014034 seconds, bootstrap likelihood -5793.415729, best rearrangement setting 8
+Bootstrap[956]: Time 0.010099 seconds, bootstrap likelihood -5790.474808, best rearrangement setting 10
+Bootstrap[957]: Time 0.010764 seconds, bootstrap likelihood -5790.879050, best rearrangement setting 9
+Bootstrap[958]: Time 0.012211 seconds, bootstrap likelihood -5732.063851, best rearrangement setting 7
+Bootstrap[959]: Time 0.012029 seconds, bootstrap likelihood -5778.040738, best rearrangement setting 6
+Bootstrap[960]: Time 0.010580 seconds, bootstrap likelihood -5728.607315, best rearrangement setting 15
+Bootstrap[961]: Time 0.012166 seconds, bootstrap likelihood -5786.721529, best rearrangement setting 8
+Bootstrap[962]: Time 0.014183 seconds, bootstrap likelihood -5816.709924, best rearrangement setting 5
+Bootstrap[963]: Time 0.012512 seconds, bootstrap likelihood -5797.539675, best rearrangement setting 7
+Bootstrap[964]: Time 0.015037 seconds, bootstrap likelihood -5738.047121, best rearrangement setting 14
+Bootstrap[965]: Time 0.014627 seconds, bootstrap likelihood -5793.249645, best rearrangement setting 12
+Bootstrap[966]: Time 0.011544 seconds, bootstrap likelihood -5789.793230, best rearrangement setting 9
+Bootstrap[967]: Time 0.010551 seconds, bootstrap likelihood -5716.835308, best rearrangement setting 11
+Bootstrap[968]: Time 0.013055 seconds, bootstrap likelihood -5773.840121, best rearrangement setting 9
+Bootstrap[969]: Time 0.009527 seconds, bootstrap likelihood -5823.577457, best rearrangement setting 9
+Bootstrap[970]: Time 0.012204 seconds, bootstrap likelihood -5780.171893, best rearrangement setting 6
+Bootstrap[971]: Time 0.010060 seconds, bootstrap likelihood -5779.810143, best rearrangement setting 12
+Bootstrap[972]: Time 0.009164 seconds, bootstrap likelihood -5775.862149, best rearrangement setting 13
+Bootstrap[973]: Time 0.008484 seconds, bootstrap likelihood -5791.704430, best rearrangement setting 10
+Bootstrap[974]: Time 0.009837 seconds, bootstrap likelihood -5778.756318, best rearrangement setting 8
+Bootstrap[975]: Time 0.009175 seconds, bootstrap likelihood -5793.563234, best rearrangement setting 10
+Bootstrap[976]: Time 0.011639 seconds, bootstrap likelihood -5712.795797, best rearrangement setting 15
+Bootstrap[977]: Time 0.008885 seconds, bootstrap likelihood -5767.377178, best rearrangement setting 12
+Bootstrap[978]: Time 0.009814 seconds, bootstrap likelihood -5754.244372, best rearrangement setting 13
+Bootstrap[979]: Time 0.011985 seconds, bootstrap likelihood -5738.396533, best rearrangement setting 14
+Bootstrap[980]: Time 0.009701 seconds, bootstrap likelihood -5846.334158, best rearrangement setting 9
+Bootstrap[981]: Time 0.014495 seconds, bootstrap likelihood -5745.086344, best rearrangement setting 13
+Bootstrap[982]: Time 0.010420 seconds, bootstrap likelihood -5759.983060, best rearrangement setting 8
+Bootstrap[983]: Time 0.009412 seconds, bootstrap likelihood -5728.825024, best rearrangement setting 7
+Bootstrap[984]: Time 0.009989 seconds, bootstrap likelihood -5736.468598, best rearrangement setting 13
+Bootstrap[985]: Time 0.011156 seconds, bootstrap likelihood -5788.217453, best rearrangement setting 7
+Bootstrap[986]: Time 0.013519 seconds, bootstrap likelihood -5765.511819, best rearrangement setting 10
+Bootstrap[987]: Time 0.014422 seconds, bootstrap likelihood -5789.292782, best rearrangement setting 7
+Bootstrap[988]: Time 0.011702 seconds, bootstrap likelihood -5716.836137, best rearrangement setting 7
+Bootstrap[989]: Time 0.013970 seconds, bootstrap likelihood -5777.745362, best rearrangement setting 15
+Bootstrap[990]: Time 0.009615 seconds, bootstrap likelihood -5773.530445, best rearrangement setting 15
+Bootstrap[991]: Time 0.008568 seconds, bootstrap likelihood -5807.381119, best rearrangement setting 10
+Bootstrap[992]: Time 0.010120 seconds, bootstrap likelihood -5755.393932, best rearrangement setting 9
+Bootstrap[993]: Time 0.008913 seconds, bootstrap likelihood -5763.324306, best rearrangement setting 7
+Bootstrap[994]: Time 0.012212 seconds, bootstrap likelihood -5738.587262, best rearrangement setting 14
+Bootstrap[995]: Time 0.009393 seconds, bootstrap likelihood -5797.704976, best rearrangement setting 9
+Bootstrap[996]: Time 0.013212 seconds, bootstrap likelihood -5826.187265, best rearrangement setting 7
+Bootstrap[997]: Time 0.014000 seconds, bootstrap likelihood -5758.556633, best rearrangement setting 15
+Bootstrap[998]: Time 0.014795 seconds, bootstrap likelihood -5743.842802, best rearrangement setting 5
+Bootstrap[999]: Time 0.010012 seconds, bootstrap likelihood -5775.997603, best rearrangement setting 6
+
+
+Overall Time for 1000 Rapid Bootstraps 12.738515 seconds
+Average Time per Rapid Bootstrap 0.012739 seconds
+
+Starting ML Search ...
+
+Fast ML optimization finished
+
+Fast ML search Time: 2.649621 seconds
+
+Slow ML Search 0 Likelihood: -5780.537450
+Slow ML Search 1 Likelihood: -5780.537450
+Slow ML Search 2 Likelihood: -5780.537450
+Slow ML Search 3 Likelihood: -5780.537450
+Slow ML Search 4 Likelihood: -5780.537450
+Slow ML Search 5 Likelihood: -5780.537450
+Slow ML Search 6 Likelihood: -5780.537450
+Slow ML Search 7 Likelihood: -5780.537450
+Slow ML Search 8 Likelihood: -5780.537450
+Slow ML Search 9 Likelihood: -5780.537450
+Slow ML optimization finished
+
+Slow ML search Time: 0.219184 seconds
+Thorough ML search Time: 0.020350 seconds
+
+Final ML Optimization Likelihood: -5780.759945
+
+Model Information:
+
+Model Parameters of Partition 0, Name: No Name Provided, Type of Data: DNA
+alpha: 0.020000
+Tree-Length: 0.006530
+rate A <-> C: 2.026695
+rate A <-> G: 161.796428
+rate A <-> T: 30.926011
+rate C <-> G: 0.033068
+rate C <-> T: 495.255827
+rate G <-> T: 1.000000
+
+freq pi(A): 0.245123
+freq pi(C): 0.263936
+freq pi(G): 0.273666
+freq pi(T): 0.217275
+
+
+ML search took 3.081062 secs or 0.000856 hours
+
+Combined Bootstrap and ML search took 15.839187 secs or 0.004400 hours
+
+Drawing Bootstrap Support Values on best-scoring ML tree ...
+
+
+
+Found 1 tree in File /mnt/d/AMR-Watch/results/phylogeny/RAxML_bestTree.AMR_WATCH
+
+
+
+Found 1 tree in File /mnt/d/AMR-Watch/results/phylogeny/RAxML_bestTree.AMR_WATCH
+
+Program execution info written to /mnt/d/AMR-Watch/results/phylogeny/RAxML_info.AMR_WATCH
+All 1000 bootstrapped trees written to: /mnt/d/AMR-Watch/results/phylogeny/RAxML_bootstrap.AMR_WATCH
+
+Best-scoring ML tree written to: /mnt/d/AMR-Watch/results/phylogeny/RAxML_bestTree.AMR_WATCH
+
+Best-scoring ML tree with support values written to: /mnt/d/AMR-Watch/results/phylogeny/RAxML_bipartitions.AMR_WATCH
+
+Best-scoring ML tree with support values as branch labels written to: /mnt/d/AMR-Watch/results/phylogeny/RAxML_bipartitionsBranchLabels.AMR_WATCH
+
+Overall execution time for full ML analysis: 15.909524 secs or 0.004419 hours or 0.000184 days
+

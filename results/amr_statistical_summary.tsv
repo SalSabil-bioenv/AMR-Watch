@@ -1,0 +1,11 @@
+sample	isolate_id	resistance_phenotype	country	year	amr_gene_count	perfect_hits	strict_hits	mdr_group
+SRR33816282	KP03	susceptible	USA	2023	28	5	23	Susceptible
+SRR33816335	KP01	susceptible	USA	2023	26	4	23	Susceptible
+SRR33816859	KP02	susceptible	USA	2023	28	5	23	Susceptible
+SRR33816982	KP04	susceptible	USA	2023	29	6	24	Susceptible
+SRR35795653	KP07	MDR	Brazil	2019	39	16	24	MDR/CRKP
+SRR35795654	KP06	carbapenem-resistant	Ukraine	2019	32	10	22	MDR/CRKP
+SRR35795655	KP09	carbapenem-resistant	Serbia	2019	33	6	27	MDR/CRKP
+SRR35795659	KP08	MDR	Georgia	2019	43	17	26	MDR/CRKP
+SRR35795921	KP10	MDR	Zambia	2022	42	15	27	MDR/CRKP
+SRR35795936	KP05	carbapenem-resistant	Egypt	2022	43	17	26	MDR/CRKP

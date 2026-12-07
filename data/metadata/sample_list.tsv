@@ -1,6 +1,11 @@
-SRR_accession	isolate_id	source	country	year	resistance_phenotype	layout
-SRR14784979	KP01	blood	Egypt	2019	MDR	PAIRED
-SRR14784980	KP02	urine	Egypt	2019	MDR	PAIRED
-SRR14784981	KP03	blood	Egypt	2019	MDR	PAIRED
-SRR14784982	KP04	urine	Egypt	2019	MDR	PAIRED
-SRR8494916	KP05	blood	USA	2017	unknown	SINGLE
+SRR_accession	isolate_id	source	country	year	resistance_phenotype
+SRR33816335	KP01	URINE, NEPHROSTOMY LEFT	USA	2023	susceptible
+SRR33816859	KP02	SPUTUM, INDUCED	USA	2023	susceptible
+SRR33816282	KP03	BRONCHIAL WASHING	USA	2023	susceptible
+SRR33816982	KP04	abdominal fluid	USA	2023	susceptible
+SRR35795936	KP05	hospital	Egypt	2022	carbapenem-resistant
+SRR35795654	KP06	hospital	Ukraine	2019	carbapenem-resistant
+SRR35795653	KP07	hospital	Brazil	2019	MDR
+SRR35795659	KP08	hospital	Georgia	2019	MDR
+SRR35795655	KP09	hospital	Serbia	2019	carbapenem-resistant
+SRR35795921	KP10	hospital	Zambia	2022	MDR

@@ -1,0 +1,17 @@
+name: amr-r
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - r-base
+  - r-ggplot2
+  - r-dplyr
+  - r-tidyr
+  - r-rcolorbrewer
+  - r-ape
+  - r-scales
+  - r-patchwork
+  - r-svglite
+  - bioconductor-ggtree
+prefix: /home/aaryan/miniforge3/envs/amr-r

@@ -1,0 +1,28 @@
+name: amr-watch
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - sra-tools
+  - fastqc
+  - multiqc
+  - trimmomatic
+  - spades
+  - bwa
+  - samtools
+  - mafft
+  - raxml
+  - blast
+  - rgi
+  - seqtk
+  - ncbi-datasets-cli
+  - entrez-direct
+  - biopython
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - jupyter
+prefix: /home/aaryan/miniforge3/envs/amr-watch
